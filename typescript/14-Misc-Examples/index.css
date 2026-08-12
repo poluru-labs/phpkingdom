@@ -1,0 +1,6 @@
+body { font-family: Georgia, "Times New Roman", serif; max-width: 760px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.6; color: #1a1a1a; }
+    h1 { font-size: 1.75rem; margin-bottom: 0.35rem; }
+    .meta { color: #555; font-size: 0.95rem; margin-bottom: 1.25rem; }
+    .brand { color:#0e7490; font-size:.8rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+    a { color:#0e7490; }
+    ol { line-height: 1.75; }

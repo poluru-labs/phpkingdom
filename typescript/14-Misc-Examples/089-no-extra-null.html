@@ -19,8 +19,6 @@
   <p>Don&#x27;t union null if optional ? is enough</p>
   <pre><code class="ts">type U={ nick?: string }; // not nick: string | null | undefined unless needed</code></pre>
 <pre id="out"></pre>
-  <script>
-document.getElementById('out').textContent='optional vs null';
-  </script>
+  <script src="089-no-extra-null.js"></script>
 </body>
 </html>

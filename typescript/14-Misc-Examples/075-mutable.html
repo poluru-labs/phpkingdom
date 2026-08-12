@@ -19,8 +19,6 @@
   <p>Remove readonly via mapping</p>
   <pre><code class="ts">type Mutable&lt;T&gt;={ -readonly [K in keyof T]: T[K] };</code></pre>
 <pre id="out"></pre>
-  <script>
-document.getElementById('out').textContent='Mutable';
-  </script>
+  <script src="075-mutable.js"></script>
 </body>
 </html>

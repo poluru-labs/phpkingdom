@@ -19,8 +19,6 @@
   <p>Variadic tuple types</p>
   <pre><code class="ts">type Head&lt;T extends any[]&gt; = T extends [infer H, ...any[]] ? H : never;</code></pre>
 <pre id="out"></pre>
-  <script>
-document.getElementById('out').textContent='variadic tuples';
-  </script>
+  <script src="017-rest-tuple.js"></script>
 </body>
 </html>

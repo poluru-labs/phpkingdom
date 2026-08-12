@@ -19,8 +19,6 @@
   <p>Deep Partial (custom)</p>
   <pre><code class="ts">type DeepPartial&lt;T&gt;={ [K in keyof T]?: DeepPartial&lt;T[K]&gt; };</code></pre>
 <pre id="out"></pre>
-  <script>
-document.getElementById('out').textContent='DeepPartial';
-  </script>
+  <script src="073-deep-partial.js"></script>
 </body>
 </html>

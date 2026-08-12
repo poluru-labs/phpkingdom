@@ -19,8 +19,6 @@
   <p>Array.isArray narrows unions</p>
   <pre><code class="ts">function f(x: string|string[]){ if(Array.isArray(x)) return x.join(); return x; }</code></pre>
 <pre id="out"></pre>
-  <script>
-document.getElementById('out').textContent=Array.isArray(['a'])?'array':'str';
-  </script>
+  <script src="090-array-isarray.js"></script>
 </body>
 </html>
