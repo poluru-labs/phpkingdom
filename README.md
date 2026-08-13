@@ -27,7 +27,29 @@ Dashboard: Bootstrap 5 + Bootstrap Icons + Devicons · brand **PHPKINGDOM** `#DA
 - Starter templates for common app and tooling workflows
 - Covers frontend, backend, testing, cloud, and design-system tracks
 - Consistent folder layout: sections → topics → examples / exercises / templates
+- External sibling `.css` / `.js` assets (no embedded page chrome styles/scripts by default)
 - Ready for phpkingdom.com publishing and local browsing
+
+## Repository layout
+
+| Path | Purpose |
+| --- | --- |
+| `*/` course folders | Tutorial HTML + sibling CSS/JS, `README.md`, often `course-index.json` |
+| `index.html` | Local dashboard entry |
+| `data/` | Generated catalog JSON for the dashboard |
+| `scripts/` | Catalog generators (`generate-catalog.mjs`) |
+| `assets/` | Shared dashboard assets |
+| `.gitignore` | Ignores `node_modules/`, `.env`, OS junk, Python caches, build outputs |
+
+## Asset conventions
+
+Lesson pages keep markup in `.html` and move presentation/behavior to sibling files:
+
+- **CSS** — `01-example.html` → `01-example.css` via `<link rel="stylesheet" href="01-example.css">`
+- **JS** — inline demos → `01-example.js` (or `01-example-2.js` when a page has multiple scripts) via `<script src="…">`
+- **Modules** — preserve `type="module"` when the lesson uses ESM
+- **CDNs** — Bootstrap, Tailwind Play CDN, Lit, etc. remain remote links
+- **Exceptions** — intentional teaching demos may keep a `<style>` block, `style=""`, or styles inside `<template>` / shadow-DOM strings (for example CSS “internal vs external” lessons, or Web Components encapsulation demos)
 
 ## Stats
 

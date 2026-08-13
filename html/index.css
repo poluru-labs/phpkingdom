@@ -1,0 +1,31 @@
+:root { --ink: #1a1a1a; --accent: #2a6f97; --bg: #f7fafc; --line: #d9e2ec; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse at top left, #e8f1f8 0%, transparent 50%),
+        radial-gradient(ellipse at bottom right, #eef6f0 0%, transparent 45%),
+        var(--bg);
+      line-height: 1.55;
+    }
+    header { padding: 2.5rem 1.5rem 1.5rem; max-width: 900px; margin: 0 auto; }
+    header h1 { margin: 0 0 0.35rem; font-size: clamp(2rem, 5vw, 2.75rem); letter-spacing: -0.02em; }
+    header .brand { color: var(--accent); font-size: 0.95rem; letter-spacing: 0.08em; text-transform: uppercase; }
+    header p { margin: 0.5rem 0 0; max-width: 36rem; color: #444; }
+    main { max-width: 900px; margin: 0 auto; padding: 0 1.5rem 3rem; }
+    section { margin: 2rem 0; }
+    section h2 {
+      margin: 0 0 0.75rem; font-size: 1.35rem; border-bottom: 2px solid var(--accent);
+      display: inline-block; padding-bottom: 0.15rem;
+    }
+    .topic { margin: 1rem 0 1.5rem; }
+    .topic h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+    ul { margin: 0; padding-left: 1.2rem; }
+    li { margin: 0.25rem 0; }
+    a { color: var(--accent); }
+    footer {
+      max-width: 900px; margin: 0 auto; padding: 1rem 1.5rem 2.5rem; color: #555;
+      font-size: 0.95rem; border-top: 1px solid var(--line);
+    }
