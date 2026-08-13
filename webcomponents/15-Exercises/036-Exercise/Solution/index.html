@@ -23,14 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("ex036-el", class extends HTMLElement {
-  connectedCallback() {
-    this.textContent = 'Fallback slot content';
-  }
-});
-document.getElementById("demo").innerHTML = "<ex036-el></ex036-el>";
-document.getElementById("out").textContent = 'Show fallback when nothing slotted.';
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

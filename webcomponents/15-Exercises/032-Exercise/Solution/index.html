@@ -23,14 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("ex032-el", class extends HTMLElement {
-  connectedCallback() {
-    this.textContent = 'delegatesFocus';
-  }
-});
-document.getElementById("demo").innerHTML = "<ex032-el></ex032-el>";
-document.getElementById("out").textContent = 'Focus an inner input via host focus.';
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

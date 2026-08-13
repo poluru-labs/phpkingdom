@@ -20,9 +20,6 @@
   <p class="meta">Tag names need a hyphen</p>
   <p>Tag names need a hyphen</p>
 <pre id="out"></pre>
-  <script>
-try { customElements.define("bad", class extends HTMLElement {}); }
-catch(e){ document.getElementById("out").textContent = e.message; }
-  </script>
+  <script src="002-hyphen-name.js"></script>
 </body>
 </html>

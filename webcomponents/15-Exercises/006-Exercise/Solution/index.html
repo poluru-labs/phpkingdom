@@ -23,14 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("ex006-el", class extends HTMLElement {
-  connectedCallback() {
-    this.textContent = 'attributeChanged log';
-  }
-});
-document.getElementById("demo").innerHTML = "<ex006-el></ex006-el>";
-document.getElementById("out").textContent = 'Log old→new when value changes.';
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

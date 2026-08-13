@@ -23,14 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("ex050-el", class extends HTMLElement {
-  connectedCallback() {
-    this.textContent = 'Icon part';
-  }
-});
-document.getElementById("demo").innerHTML = "<ex050-el></ex050-el>";
-document.getElementById("out").textContent = 'Expose part=icon for sizing.';
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

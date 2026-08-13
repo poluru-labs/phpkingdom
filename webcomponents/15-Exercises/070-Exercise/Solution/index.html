@@ -23,14 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("ex070-el", class extends HTMLElement {
-  connectedCallback() {
-    this.textContent = 'Host context active';
-  }
-});
-document.getElementById("demo").innerHTML = "<ex070-el></ex070-el>";
-document.getElementById("out").textContent = ':host([active]) border style.';
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

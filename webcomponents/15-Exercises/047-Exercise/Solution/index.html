@@ -23,14 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("ex047-el", class extends HTMLElement {
-  connectedCallback() {
-    this.textContent = 'Upgrade existing element';
-  }
-});
-document.getElementById("demo").innerHTML = "<ex047-el></ex047-el>";
-document.getElementById("out").textContent = 'Define after element already in DOM.';
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

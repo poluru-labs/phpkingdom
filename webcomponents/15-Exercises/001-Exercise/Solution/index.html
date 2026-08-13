@@ -23,12 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("hello-world", class extends HTMLElement {
-  connectedCallback() { this.textContent = "Hello"; }
-});
-document.getElementById("demo").innerHTML = "<hello-world></hello-world>";
-document.getElementById("out").textContent = "done";
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

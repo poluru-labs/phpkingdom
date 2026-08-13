@@ -20,10 +20,6 @@
   <p class="meta">attachShadow({mode:'open'})</p>
   <p>attachShadow({mode:'open'})</p>
 <pre id="out"></pre>
-  <script>
-const el = document.createElement("div");
-el.attachShadow({mode:"open"}).textContent = "shadow";
-document.getElementById("out").textContent = el.shadowRoot.textContent;
-  </script>
+  <script src="007-attach-shadow-open.js"></script>
 </body>
 </html>

@@ -23,14 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("ex073-el", class extends HTMLElement {
-  connectedCallback() {
-    this.textContent = 'cancelable save event';
-  }
-});
-document.getElementById("demo").innerHTML = "<ex073-el></ex073-el>";
-document.getElementById("out").textContent = 'preventDefault veto pattern.';
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

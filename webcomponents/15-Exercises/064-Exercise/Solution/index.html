@@ -23,14 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("ex064-el", class extends HTMLElement {
-  connectedCallback() {
-    this.textContent = 'Assert shadow button';
-  }
-});
-document.getElementById("demo").innerHTML = "<ex064-el></ex064-el>";
-document.getElementById("out").textContent = 'Test idea: query shadow button exists.';
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

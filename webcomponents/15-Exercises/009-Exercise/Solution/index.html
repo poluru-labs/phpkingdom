@@ -23,14 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("ex009-el", class extends HTMLElement {
-  connectedCallback() {
-    this.textContent = 'Clone template into shadow';
-  }
-});
-document.getElementById("demo").innerHTML = "<ex009-el></ex009-el>";
-document.getElementById("out").textContent = 'Stamp a <template> into attachShadow.';
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

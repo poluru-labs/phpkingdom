@@ -23,14 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("ex028-el", class extends HTMLElement {
-  connectedCallback() {
-    this.textContent = 'Name tag attribute';
-  }
-});
-document.getElementById("demo").innerHTML = "<ex028-el></ex028-el>";
-document.getElementById("out").textContent = "Render getAttribute('name') in shadow.";
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

@@ -23,14 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("ex067-el", class extends HTMLElement {
-  connectedCallback() {
-    this.textContent = 'Idle warm work';
-  }
-});
-document.getElementById("demo").innerHTML = "<ex067-el></ex067-el>";
-document.getElementById("out").textContent = 'Defer work with requestIdleCallback.';
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

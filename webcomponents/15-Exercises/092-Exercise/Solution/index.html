@@ -23,14 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("ex092-el", class extends HTMLElement {
-  connectedCallback() {
-    this.textContent = 'Character counter';
-  }
-});
-document.getElementById("demo").innerHTML = "<ex092-el></ex092-el>";
-document.getElementById("out").textContent = 'Count input length vs maxlength.';
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

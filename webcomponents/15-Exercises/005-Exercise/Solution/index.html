@@ -23,14 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("ex005-el", class extends HTMLElement {
-  connectedCallback() {
-    this.textContent = 'observedAttributes color';
-  }
-});
-document.getElementById("demo").innerHTML = "<ex005-el></ex005-el>";
-document.getElementById("out").textContent = 'Observe color and set style.color.';
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

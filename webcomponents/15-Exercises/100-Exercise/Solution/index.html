@@ -23,14 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("ex100-el", class extends HTMLElement {
-  connectedCallback() {
-    this.textContent = 'README checklist';
-  }
-});
-document.getElementById("demo").innerHTML = "<ex100-el></ex100-el>";
-document.getElementById("out").textContent = 'Checklist: a11y, events, docs, tests.';
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>

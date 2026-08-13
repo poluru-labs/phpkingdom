@@ -23,14 +23,6 @@
   <div id="demo"></div>
   <pre id="out"></pre>
   <p><a href="../Problem/index.html">Back to Problem</a></p>
-  <script>
-customElements.define("ex022-el", class extends HTMLElement {
-  connectedCallback() {
-    this.textContent = 'Constructable stylesheet';
-  }
-});
-document.getElementById("demo").innerHTML = "<ex022-el></ex022-el>";
-document.getElementById("out").textContent = 'Share one CSSStyleSheet via adoptedStyleSheets.';
-  </script>
+  <script src="index.js"></script>
 </body>
 </html>
