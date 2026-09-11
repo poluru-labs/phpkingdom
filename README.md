@@ -1,4 +1,4 @@
-# phpkingdom.com Tutorials
+# phpkingdom.com Tutorials and Examples
 
 Tutorial packs for [phpkingdom.com](https://phpkingdom.com) — practical HTML examples, exercises, and starter templates for web and Node.js topics.
 
