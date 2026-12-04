@@ -1430,6 +1430,27 @@
           "label": "Multi-pack index"
         }
       ]
+    },
+    {
+      "title": "Stacked Rebase",
+      "items": [
+        {
+          "href": "/tutorials/git/rebase-update-refs",
+          "label": "rebase --update-refs"
+        },
+        {
+          "href": "/tutorials/git/rebase-update-refs-config",
+          "label": "rebase.updateRefs"
+        },
+        {
+          "href": "/tutorials/git/rebase-exec",
+          "label": "rebase --exec"
+        },
+        {
+          "href": "/tutorials/git/rebase-onto-stack",
+          "label": "rebase --onto a new base"
+        }
+      ]
     }
   ]
 }

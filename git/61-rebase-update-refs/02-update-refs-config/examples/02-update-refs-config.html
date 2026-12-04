@@ -1,0 +1,43 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Stacked Rebase
+topic title: rebase.updateRefs
+content type: Example
+item number: 02
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>rebase.updateRefs | phpkingdom.com</title>
+  <link rel="stylesheet" href="02-update-refs-config.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 02</span>
+    <h1>rebase.updateRefs</h1>
+    <p><strong>Section:</strong> Stacked Rebase</p>
+    <p><a href="../../index.html">← Stacked Rebase</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git config --global rebase.updateRefs true
+git rebase main
+git config --get rebase.updateRefs</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>The setting applies to interactive and non-interactive rebase.
+Pass --no-update-refs for one rebase that should leave the other branch tips where they are.
+It has no effect on merge or on reset.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

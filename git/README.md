@@ -5,8 +5,8 @@ Generated tutorial content for phpkingdom.com.
 - Author: Subrahmanyam Poluru
 - Email: mail.polurus@gmail.com
 - Website: polurus.com
-- Sections: 58
-- Topics: 285
+- Sections: 59
+- Topics: 289
 - Files per topic: 25 examples, 25 exercises, 25 templates
 
 Examples are topic-aware (init, branch, merge, rebase, hooks, LFS, worktrees, gh, CI, and more).
@@ -38,6 +38,7 @@ Hand-written packs in sections 53–64. They sit beside the generated lessons an
 - **Revision ranges** — double-dot, triple-dot, and pickaxe search in [`58-revision-ranges`](58-revision-ranges/index.html).
 - **Format-patch** — export and apply mailbox patches in [`59-format-patch`](59-format-patch/index.html).
 - **Repository maintenance** — commit graphs and scheduled upkeep in [`60-maintenance`](60-maintenance/index.html).
+- **Stacked rebase** — `--update-refs` and `--exec` in [`61-rebase-update-refs`](61-rebase-update-refs/index.html).
 
 ## Course practice packs
 

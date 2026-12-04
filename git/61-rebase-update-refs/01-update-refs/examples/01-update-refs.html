@@ -1,0 +1,45 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Stacked Rebase
+topic title: rebase --update-refs
+content type: Example
+item number: 01
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>rebase --update-refs | phpkingdom.com</title>
+  <link rel="stylesheet" href="01-update-refs.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 01</span>
+    <h1>rebase --update-refs</h1>
+    <p><strong>Section:</strong> Stacked Rebase</p>
+    <p><a href="../../index.html">← Stacked Rebase</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git branch
+git rebase --update-refs main
+git log --oneline --decorate -8</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>A stack is feature-a, then feature-b that contains feature-a, then feature-c that contains both.
+Without --update-refs, rebasing feature-c leaves feature-a and feature-b on the old commits.
+With the flag, Git rewrites those branch refs when the commits they point at are replayed.
+Branches checked out in another worktree are left alone.</code></pre>
+      </section>
+    </div>
+    <p class="note">This rewrites every replayed commit. Push the updated branches with --force-with-lease, and only if those branches are yours.</p>
+  </main>
+</body>
+</html>

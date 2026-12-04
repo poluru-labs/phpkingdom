@@ -1,0 +1,43 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Stacked Rebase
+topic title: rebase --exec
+content type: Example
+item number: 03
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>rebase --exec | phpkingdom.com</title>
+  <link rel="stylesheet" href="03-rebase-exec.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 03</span>
+    <h1>rebase --exec</h1>
+    <p><strong>Section:</strong> Stacked Rebase</p>
+    <p><a href="../../index.html">← Stacked Rebase</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git rebase -i --exec &quot;npm test&quot; main</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>Git inserts exec lines after every pick in the todo list.
+A failing command stops the rebase at that commit.
+Fix the commit, or git rebase --edit-todo, then git rebase --continue.
+Use a command that exists in this repository. The example assumes npm test is the project check.</code></pre>
+      </section>
+    </div>
+    <p class="note">A stopped rebase leaves the repository in the middle of the replay. Continue or abort before you switch tasks.</p>
+  </main>
+</body>
+</html>

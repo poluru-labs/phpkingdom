@@ -1,0 +1,43 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Stacked Rebase
+topic title: rebase --onto a new base
+content type: Example
+item number: 04
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>rebase --onto a new base | phpkingdom.com</title>
+  <link rel="stylesheet" href="04-rebase-onto.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 04</span>
+    <h1>rebase --onto a new base</h1>
+    <p><strong>Section:</strong> Stacked Rebase</p>
+    <p><a href="../../index.html">← Stacked Rebase</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git fetch origin
+git rebase --update-refs --onto origin/main old-main feature-c
+git log --oneline --decorate origin/main..feature-c</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>--onto origin/main old-main feature-c takes commits reachable from feature-c but not from old-main, and replays them onto origin/main.
+old-main is the previous base, not the branch you want to delete.
+--update-refs then points feature-a and feature-b at their replayed copies when those tips were inside the range.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
