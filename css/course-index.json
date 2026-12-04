@@ -73,6 +73,10 @@
         {
           "href": "/tutorials/css/icons",
           "label": "Icons"
+        },
+        {
+          "href": "/tutorials/css/text-wrap",
+          "label": "Text Wrap"
         }
       ]
     },

@@ -1,0 +1,29 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 03-Text/05-text-wrap
+  example: 04-stable.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>text-wrap: stable | phpkingdom.com</title>
+  <link rel="stylesheet" href="04-stable.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>text-wrap: stable</h1>
+    <p class="meta">stable keeps earlier lines still while the user edits the last line.</p>
+    <div class="demo">
+      <textarea class="editor" rows="4">Edit this sentence and watch the wrapped lines stay put while the last line changes.</textarea>
+    </div>
+    <pre><code>.editor { text-wrap: stable; }</code></pre>
+    <p class="note">Type in the box. stable avoids reflowing the whole paragraph on each keystroke.</p>
+  </div>
+</body>
+</html>
