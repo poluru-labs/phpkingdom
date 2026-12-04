@@ -5,8 +5,8 @@ Generated tutorial content for phpkingdom.com.
 - Author: Subrahmanyam Poluru
 - Email: mail.polurus@gmail.com
 - Website: polurus.com
-- Sections: 52
-- Topics: 261
+- Sections: 53
+- Topics: 265
 - Files per topic: 25 examples, 25 exercises, 25 templates
 
 Examples are topic-aware (init, branch, merge, rebase, hooks, LFS, worktrees, gh, CI, and more).
@@ -32,6 +32,7 @@ Hand-written packs in sections 53–64. They sit beside the generated lessons an
 
 - **Patch staging** — hunk-level add, edit, restore, and reset in [`53-patch-staging`](53-patch-staging/index.html).
 - **Fixup and autosquash** — `commit --fixup` and `rebase --autosquash` in [`54-fixup-autosquash`](54-fixup-autosquash/index.html).
+- **Rerere** — record and reuse conflict resolutions in [`55-rerere`](55-rerere/index.html).
 
 ## Course practice packs
 

@@ -1,0 +1,45 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Rerere
+topic title: Record a resolution
+content type: Example
+item number: 02
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Record a resolution | phpkingdom.com</title>
+  <link rel="stylesheet" href="02-record.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 02</span>
+    <h1>Record a resolution</h1>
+    <p><strong>Section:</strong> Rerere</p>
+    <p><a href="../../index.html">← Rerere</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git status
+# Edit the file until the conflict markers are gone.
+git add path/to/file
+git rerere status
+git rebase --continue</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>Git records the resolution when the conflicted path is staged.
+rerere status lists paths that still need a resolution.
+A resolution is tied to the conflicted text, not to the branch name.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Rerere
+topic title: Reuse a resolution
+content type: Example
+item number: 03
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Reuse a resolution | phpkingdom.com</title>
+  <link rel="stylesheet" href="03-reuse.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 03</span>
+    <h1>Reuse a resolution</h1>
+    <p><strong>Section:</strong> Rerere</p>
+    <p><a href="../../index.html">← Rerere</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git merge feature/billing
+git diff
+git rerere remaining
+git add -u
+git merge --continue</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>If the conflict text matches a recorded preimage, Git writes the old resolution into the file.
+Read the diff before you stage it. A match can still be wrong if the surrounding code has moved on.
+rerere remaining lists paths that did not get a recorded resolution.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

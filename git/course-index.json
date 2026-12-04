@@ -1304,6 +1304,27 @@
           "label": "rebase.autoSquash"
         }
       ]
+    },
+    {
+      "title": "Rerere",
+      "items": [
+        {
+          "href": "/tutorials/git/rerere-enable",
+          "label": "Enable rerere"
+        },
+        {
+          "href": "/tutorials/git/rerere-record",
+          "label": "Record a resolution"
+        },
+        {
+          "href": "/tutorials/git/rerere-reuse",
+          "label": "Reuse a resolution"
+        },
+        {
+          "href": "/tutorials/git/rerere-forget",
+          "label": "Forget a resolution"
+        }
+      ]
     }
   ]
 }
