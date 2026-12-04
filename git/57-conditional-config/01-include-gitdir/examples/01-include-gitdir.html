@@ -1,0 +1,48 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Conditional Config
+topic title: includeIf gitdir
+content type: Example
+item number: 01
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>includeIf gitdir | phpkingdom.com</title>
+  <link rel="stylesheet" href="01-include-gitdir.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 01</span>
+    <h1>includeIf gitdir</h1>
+    <p><strong>Section:</strong> Conditional Config</p>
+    <p><a href="../../index.html">← Conditional Config</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code># ~/.gitconfig
+[includeIf &quot;gitdir:~/work/&quot;]
+    path = ~/.gitconfig-work
+
+# ~/.gitconfig-work
+[user]
+    name = Subrahmanyam Poluru
+    email = work@example.com</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>The gitdir pattern matches the .git directory path.
+A trailing slash means &quot;this directory and anything under it&quot;.
+The included file is a normal Git config. Keep secrets out of it.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1346,6 +1346,27 @@
           "label": "Suppress noisy diffs"
         }
       ]
+    },
+    {
+      "title": "Conditional Config",
+      "items": [
+        {
+          "href": "/tutorials/git/include-gitdir",
+          "label": "includeIf gitdir"
+        },
+        {
+          "href": "/tutorials/git/include-remote",
+          "label": "includeIf hasconfig"
+        },
+        {
+          "href": "/tutorials/git/config-origin",
+          "label": "Show config origin"
+        },
+        {
+          "href": "/tutorials/git/config-local",
+          "label": "Local identity override"
+        }
+      ]
     }
   ]
 }

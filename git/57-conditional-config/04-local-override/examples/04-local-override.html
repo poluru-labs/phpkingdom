@@ -1,0 +1,42 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Conditional Config
+topic title: Local identity override
+content type: Example
+item number: 04
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Local identity override | phpkingdom.com</title>
+  <link rel="stylesheet" href="04-local-override.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 04</span>
+    <h1>Local identity override</h1>
+    <p><strong>Section:</strong> Conditional Config</p>
+    <p><a href="../../index.html">← Conditional Config</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git config --local user.email mail.polurus@gmail.com
+git config --show-origin --get user.email</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>Local config lives in .git/config and wins over global and included values.
+Use it for a single clone that does not fit the directory rule.
+Do not commit .git/config. It is not a tracked file.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
