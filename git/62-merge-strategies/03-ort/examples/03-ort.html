@@ -1,0 +1,43 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Merge Strategies
+topic title: Merge with ort
+content type: Example
+item number: 03
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Merge with ort | phpkingdom.com</title>
+  <link rel="stylesheet" href="03-ort.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 03</span>
+    <h1>Merge with ort</h1>
+    <p><strong>Section:</strong> Merge Strategies</p>
+    <p><a href="../../index.html">← Merge Strategies</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git merge -s ort feature/login
+git merge -s ort --no-ff feature/login</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>ort has been the default strategy for merging two branches since Git 2.34.
+Naming -s ort does not change that default. It makes a script obvious.
+The older recursive strategy is still available as -s recursive if you need to compare behavior.
+ort does not apply to more than two heads. An octopus merge uses the octopus strategy.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

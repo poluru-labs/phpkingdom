@@ -1451,6 +1451,27 @@
           "label": "rebase --onto a new base"
         }
       ]
+    },
+    {
+      "title": "Merge Strategies",
+      "items": [
+        {
+          "href": "/tutorials/git/conflict-zdiff3",
+          "label": "zdiff3 conflict style"
+        },
+        {
+          "href": "/tutorials/git/diff-histogram",
+          "label": "Histogram diff"
+        },
+        {
+          "href": "/tutorials/git/merge-ort",
+          "label": "Merge with ort"
+        },
+        {
+          "href": "/tutorials/git/merge-quit",
+          "label": "Quit or abort a merge"
+        }
+      ]
     }
   ]
 }

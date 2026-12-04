@@ -1,0 +1,43 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Merge Strategies
+topic title: Quit or abort a merge
+content type: Example
+item number: 04
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Quit or abort a merge | phpkingdom.com</title>
+  <link rel="stylesheet" href="04-quit-abort.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 04</span>
+    <h1>Quit or abort a merge</h1>
+    <p><strong>Section:</strong> Merge Strategies</p>
+    <p><a href="../../index.html">← Merge Strategies</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git merge --abort
+git merge --quit</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>--abort resets the index and work tree to HEAD from before the merge. It needs MERGE_HEAD, so it only works during a merge.
+--quit forgets that a merge is in progress and leaves the index and files as they are.
+Use abort when you want the branch back. Use quit when you have copied the conflicted result somewhere else and only need Git to stop treating the merge as active.</code></pre>
+      </section>
+    </div>
+    <p class="note">abort discards uncommitted merge work in the index and work tree. Stash or copy files first if you still need them.</p>
+  </main>
+</body>
+</html>

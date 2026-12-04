@@ -1,0 +1,43 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Merge Strategies
+topic title: Histogram diff
+content type: Example
+item number: 02
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Histogram diff | phpkingdom.com</title>
+  <link rel="stylesheet" href="02-histogram.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 02</span>
+    <h1>Histogram diff</h1>
+    <p><strong>Section:</strong> Merge Strategies</p>
+    <p><a href="../../index.html">← Merge Strategies</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git config --global diff.algorithm histogram
+git diff
+git diff --histogram -- src/app.js</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>histogram is better at matching moved blocks than the classic Myers algorithm.
+It is a presentation choice. It does not change what is stored in a commit.
+Set it locally first if you only want it in one repository: git config diff.algorithm histogram.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
