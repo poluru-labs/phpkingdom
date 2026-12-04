@@ -1,0 +1,44 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Repository Maintenance
+topic title: Automatic gc
+content type: Example
+item number: 03
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Automatic gc | phpkingdom.com</title>
+  <link rel="stylesheet" href="03-gc-auto.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 03</span>
+    <h1>Automatic gc</h1>
+    <p><strong>Section:</strong> Repository Maintenance</p>
+    <p><a href="../../index.html">← Repository Maintenance</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git config --global gc.auto 256
+git gc --auto
+git count-objects -vH</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>gc.auto is how many loose objects trigger an automatic pack.
+git gc --auto does nothing when the repo is already under the threshold.
+count-objects shows loose object size and pack size.
+Leave auto-gc on unless git maintenance is already packing this clone.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

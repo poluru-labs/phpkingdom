@@ -1409,6 +1409,27 @@
           "label": "git request-pull"
         }
       ]
+    },
+    {
+      "title": "Repository Maintenance",
+      "items": [
+        {
+          "href": "/tutorials/git/maintenance-start",
+          "label": "git maintenance start"
+        },
+        {
+          "href": "/tutorials/git/commit-graph",
+          "label": "Commit graph"
+        },
+        {
+          "href": "/tutorials/git/gc-auto",
+          "label": "Automatic gc"
+        },
+        {
+          "href": "/tutorials/git/multi-pack-index",
+          "label": "Multi-pack index"
+        }
+      ]
     }
   ]
 }
