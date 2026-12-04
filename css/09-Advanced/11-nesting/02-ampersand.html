@@ -1,0 +1,36 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 09-Advanced/11-nesting
+  example: 02-ampersand.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Ampersand Parent | phpkingdom.com</title>
+  <link rel="stylesheet" href="02-ampersand.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Ampersand Parent</h1>
+    <p class="meta">The & selector points at the parent for states and modifiers.</p>
+    <div class="demo">
+      <p>
+        <button class="btn" type="button">Save</button>
+        <button class="btn ghost" type="button">Cancel</button>
+      </p>
+    </div>
+    <pre><code>.btn {
+  &amp;:hover { filter: brightness(1.08); }
+  &amp;:focus-visible { outline: 2px solid #115e59; outline-offset: 3px; }
+  &amp;.ghost { background: transparent; color: var(--accent); }
+}</code></pre>
+    <p class="note">Use & when the nested selector is not a descendant: :hover, :focus-visible, and extra classes.</p>
+  </div>
+</body>
+</html>

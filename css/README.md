@@ -21,6 +21,10 @@ python3 upgrade_css.py
 
 Last upgrade touched ~141 new lesson files; topic HTML count ≈ 306.
 
+## Feature additions
+
+- **Nesting** — native CSS nesting in `09-Advanced/11-nesting`.
+
 ## Assets
 
 Lesson pages use **external** stylesheets and scripts when present:

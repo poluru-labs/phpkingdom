@@ -251,6 +251,10 @@
         {
           "href": "/tutorials/css/color-mix",
           "label": "Color Mix"
+        },
+        {
+          "href": "/tutorials/css/nesting",
+          "label": "Nesting"
         }
       ]
     },

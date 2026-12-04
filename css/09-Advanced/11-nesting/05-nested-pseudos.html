@@ -1,0 +1,37 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 09-Advanced/11-nesting
+  example: 05-nested-pseudos.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Nested Pseudo-elements | phpkingdom.com</title>
+  <link rel="stylesheet" href="05-nested-pseudos.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Nested Pseudo-elements</h1>
+    <p class="meta">&::before attaches a generated marker to the parent.</p>
+    <div class="demo">
+      <blockquote class="quote">Nest related declarations with the element they belong to.</blockquote>
+    </div>
+    <pre><code>.quote {
+  &amp;::before {
+    content: &quot;&quot;;
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 3px;
+    background: var(--accent);
+  }
+}</code></pre>
+    <p class="note">Pseudo-elements need the ampersand so they attach to .quote rather than a descendant.</p>
+  </div>
+</body>
+</html>
