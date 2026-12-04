@@ -1,0 +1,44 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Revision Ranges
+topic title: Triple-dot range
+content type: Example
+item number: 02
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Triple-dot range | phpkingdom.com</title>
+  <link rel="stylesheet" href="02-triple-dot.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 02</span>
+    <h1>Triple-dot range</h1>
+    <p><strong>Section:</strong> Revision Ranges</p>
+    <p><a href="../../index.html">← Revision Ranges</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git log --oneline --left-right main...feature
+git diff main...feature
+git merge-base main feature</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>git diff A...B diffs from the merge base of A and B to B.
+That is the review diff for a feature branch when main has moved.
+git log A...B lists commits reachable from either tip but not from both.
+--left-right marks which side each commit is on.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

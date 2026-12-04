@@ -1367,6 +1367,27 @@
           "label": "Local identity override"
         }
       ]
+    },
+    {
+      "title": "Revision Ranges",
+      "items": [
+        {
+          "href": "/tutorials/git/double-dot",
+          "label": "Double-dot range"
+        },
+        {
+          "href": "/tutorials/git/triple-dot",
+          "label": "Triple-dot range"
+        },
+        {
+          "href": "/tutorials/git/pickaxe",
+          "label": "Pickaxe search"
+        },
+        {
+          "href": "/tutorials/git/pickaxe-regex",
+          "label": "Regex pickaxe and follow"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,42 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Revision Ranges
+topic title: Regex pickaxe and follow
+content type: Example
+item number: 04
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Regex pickaxe and follow | phpkingdom.com</title>
+  <link rel="stylesheet" href="04-pickaxe-regex.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 04</span>
+    <h1>Regex pickaxe and follow</h1>
+    <p><strong>Section:</strong> Revision Ranges</p>
+    <p><a href="../../index.html">← Revision Ranges</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git log -G &#x27;login\(&#x27; --oneline -- src/auth.js
+git log --follow --oneline -- README.md</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>-G shows commits whose added or removed lines match the regex, even when the match count stays the same.
+--follow keeps history across a rename for a single path.
+--follow is not reliable when you pass more than one path.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

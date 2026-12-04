@@ -1,0 +1,42 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Revision Ranges
+topic title: Pickaxe search
+content type: Example
+item number: 03
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Pickaxe search | phpkingdom.com</title>
+  <link rel="stylesheet" href="03-pickaxe.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 03</span>
+    <h1>Pickaxe search</h1>
+    <p><strong>Section:</strong> Revision Ranges</p>
+    <p><a href="../../index.html">← Revision Ranges</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git log -S &#x27;function login&#x27; --oneline -- src/
+git log -S &#x27;function login&#x27; -p -- src/auth.js</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>-S counts occurrences of the string. A commit is shown when the count changes.
+It finds an added or removed call, not a commit that only moved the same text inside a file without changing the count.
+Limit the path when you know the directory.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
