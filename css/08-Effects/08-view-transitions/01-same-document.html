@@ -1,0 +1,35 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 08-Effects/08-view-transitions
+  example: 01-same-document.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Same-Document Transition | phpkingdom.com</title>
+  <link rel="stylesheet" href="01-same-document.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Same-Document Transition</h1>
+    <p class="meta">document.startViewTransition crossfades a DOM update.</p>
+    <div class="demo">
+      <button class="btn" id="swap" type="button">Swap panel</button>
+      <div class="panel" id="panel" data-state="a">Panel A — the current view</div>
+    </div>
+    <pre><code>if (document.startViewTransition) {
+  document.startViewTransition(update);
+} else {
+  update();
+}</code></pre>
+    <p class="note">Browsers without the API still swap the panel immediately.</p>
+  </div>
+  <script src="01-same-document.js"></script>
+</body>
+</html>

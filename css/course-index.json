@@ -206,6 +206,10 @@
         {
           "href": "/tutorials/css/scroll-driven",
           "label": "Scroll Driven"
+        },
+        {
+          "href": "/tutorials/css/view-transitions",
+          "label": "View Transitions"
         }
       ]
     },

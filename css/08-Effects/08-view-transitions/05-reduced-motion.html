@@ -1,0 +1,34 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 08-Effects/08-view-transitions
+  example: 05-reduced-motion.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Reduced Motion | phpkingdom.com</title>
+  <link rel="stylesheet" href="05-reduced-motion.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Reduced Motion</h1>
+    <p class="meta">Skip the snapshot animation when the visitor asks for less motion.</p>
+    <div class="demo">
+      <button class="btn" id="swap" type="button">Toggle quiet update</button>
+      <div class="panel" id="panel">Quiet by request</div>
+    </div>
+    <pre><code>@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*) { animation: none; }
+}</code></pre>
+    <p class="note">The class on the button is visual only. The script is what skips the transition.</p>
+  </div>
+  <script src="05-reduced-motion.js"></script>
+</body>
+</html>

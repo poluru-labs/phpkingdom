@@ -1,0 +1,32 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 08-Effects/08-view-transitions
+  example: 03-custom-keyframes.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Custom Transition Keyframes | phpkingdom.com</title>
+  <link rel="stylesheet" href="03-custom-keyframes.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Custom Transition Keyframes</h1>
+    <p class="meta">Style ::view-transition-old and ::view-transition-new for a named group.</p>
+    <div class="demo">
+      <button class="btn" id="swap" type="button">Slide panel</button>
+      <div class="panel" id="panel">Slide between states</div>
+    </div>
+    <pre><code>::view-transition-old(panel) { animation: slide-out .35s ease both; }
+::view-transition-new(panel) { animation: slide-in .35s ease both; }</code></pre>
+    <p class="note">Custom animations replace the default crossfade for that name.</p>
+  </div>
+  <script src="03-custom-keyframes.js"></script>
+</body>
+</html>

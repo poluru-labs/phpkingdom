@@ -1,0 +1,34 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 08-Effects/08-view-transitions
+  example: 04-feature-detect.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Feature Detect | phpkingdom.com</title>
+  <link rel="stylesheet" href="04-feature-detect.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Feature Detect</h1>
+    <p class="meta">Check startViewTransition before calling it.</p>
+    <div class="demo">
+      <button class="btn" id="swap" type="button">Run update</button>
+      <p id="status">Waiting for a click.</p>
+    </div>
+    <pre><code>const reduce = matchMedia(&quot;(prefers-reduced-motion: reduce)&quot;).matches;
+if (!reduce &amp;&amp; document.startViewTransition) {
+  document.startViewTransition(update);
+}</code></pre>
+    <p class="note">The status line reports which path the button took.</p>
+  </div>
+  <script src="04-feature-detect.js"></script>
+</body>
+</html>
