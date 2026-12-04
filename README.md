@@ -36,6 +36,10 @@ Dashboard: Bootstrap 5 + Bootstrap Icons + Devicons · brand **PHPKINGDOM** `#DA
 
 The [CSS course](css/README.md) adds eight packs (40 lessons): nesting, anchor positioning, view transitions, scroll snap, `light-dark()`, the Popover API, `text-wrap`, and `@property`.
 
+### Git
+
+The [Git course](git/README.md) adds twelve packs (48 lessons) in sections 53–64: patch staging, fixup and autosquash, rerere, attributes, conditional config, revision ranges, format-patch, maintenance, stacked rebase, merge strategies, reftable, and commit trailers.
+
 ## Repository layout
 
 | Path | Purpose |
@@ -62,8 +66,8 @@ Lesson pages keep markup in `.html` and move presentation/behavior to sibling fi
 | Metric | Count |
 | --- | ---: |
 | Courses | 35 |
-| Topics | 3,870 |
-| Examples | 85,947 |
+| Topics | 3,918 |
+| Examples | 85,995 |
 | Exercises | 1,325 |
 | Templates | 875 |
 
@@ -82,7 +86,7 @@ Lesson pages keep markup in `.html` and move presentation/behavior to sibling fi
 | [Amazon DynamoDB with Node.js](dynamodb/README.md) | 245 | 6,125 · [open](dynamodb/01-dynamodb-basics/04-how-dynamodb-works/examples/) | 25 · [open](dynamodb/49-Exercises/index.html) | 25 · [open](dynamodb/50-Templates/index.html) |
 | [ES6](es6/README.md) | 81 | 405 · [open](es6/01-Basics/01-introduction/01-what-is-es6.html) | 100 · [open](es6/15-Exercises/index.html) | 25 · [open](es6/16-Templates/index.html) |
 | [Express.js](express/README.md) | 70 | 1,750 · [open](express/01-basics/03-setup/examples/) | 25 · [open](express/14-Exercises/index.html) | 25 · [open](express/15-Templates/index.html) |
-| [Git](git/README.md) | 253 | 6,325 · [open](git/01-git-basics/01-introduction/examples/) | 25 · [open](git/51-Exercises/index.html) | 25 · [open](git/52-Templates/index.html) |
+| [Git](git/README.md) | 301 | 6,373 · [open](git/01-git-basics/01-introduction/examples/) | 25 · [open](git/51-Exercises/index.html) | 25 · [open](git/52-Templates/index.html) |
 | [GraphQL with Node.js](graphql/README.md) | 234 | 5,850 · [open](graphql/01-graphql-basics/05-graphql-use-cases/examples/) | 25 · [open](graphql/47-Exercises/index.html) | 25 · [open](graphql/48-Templates/index.html) |
 | [HTML](html/README.md) | 30 | 307 · [open](html/01-Basics/01-introduction/01-what-is-html.html) | 25 · [open](html/09-Exercises/index.html) | 25 · [open](html/12-Page-Templates/index.html) |
 | [HTML5 APIs](html5-apis/README.md) | 60 | 300 · [open](html5-apis/01-Basics/01-introduction/01-what-are-html5-apis.html) | 100 · [open](html5-apis/13-Exercises/index.html) | 25 · [open](html5-apis/14-Templates/index.html) |
