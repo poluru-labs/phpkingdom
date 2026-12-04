@@ -28,6 +28,7 @@ Last upgrade touched ~141 new lesson files; topic HTML count ≈ 306.
 - **View transitions** — same-document crossfades in `08-Effects/08-view-transitions`.
 - **Scroll snap** — horizontal and vertical snap tracks in `04-Layout/07-scroll-snap`.
 - **light-dark()** — scheme-aware colors in `09-Advanced/13-light-dark`.
+- **Popover** — Popover API styling in `10-Components/06-popover`.
 
 ## Assets
 

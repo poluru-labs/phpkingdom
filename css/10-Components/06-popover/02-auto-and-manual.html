@@ -1,0 +1,36 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 10-Components/06-popover
+  example: 02-auto-and-manual.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Auto and Manual | phpkingdom.com</title>
+  <link rel="stylesheet" href="02-auto-and-manual.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Auto and Manual</h1>
+    <p class="meta">popover=auto closes on outside click. popover=manual stays until closed.</p>
+    <div class="demo">
+      <button class="btn" type="button" popovertarget="auto-tip">Auto</button>
+      <button class="btn ghost" type="button" popovertarget="manual-tip">Manual</button>
+      <div id="auto-tip" popover="auto"><p>Closes when you click outside.</p></div>
+      <div id="manual-tip" popover="manual">
+        <p>Stays open until you press Close.</p>
+        <button class="btn" type="button" popovertarget="manual-tip" popovertargetaction="hide">Close</button>
+      </div>
+    </div>
+    <pre><code>&lt;div id=&quot;auto-tip&quot; popover=&quot;auto&quot;&gt;...&lt;/div&gt;
+&lt;div id=&quot;manual-tip&quot; popover=&quot;manual&quot;&gt;...&lt;/div&gt;</code></pre>
+    <p class="note">Use manual for a picker the reader should dismiss on purpose.</p>
+  </div>
+</body>
+</html>

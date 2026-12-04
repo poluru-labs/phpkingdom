@@ -1,0 +1,35 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 10-Components/06-popover
+  example: 04-entry-motion.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Entry Motion | phpkingdom.com</title>
+  <link rel="stylesheet" href="04-entry-motion.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Entry Motion</h1>
+    <p class="meta">@starting-style fades a popover in when it switches to :popover-open.</p>
+    <div class="demo">
+      <button class="btn" type="button" popovertarget="hello">Open</button>
+      <div id="hello" popover><p>Fades and rises into place.</p></div>
+    </div>
+    <pre><code>[popover] {
+  transition: opacity .18s ease, transform .18s ease, display .18s allow-discrete, overlay .18s allow-discrete;
+}
+@starting-style {
+  [popover]:popover-open { opacity: 0; transform: translateY(8px); }
+}</code></pre>
+    <p class="note">allow-discrete lets display and overlay participate in the transition.</p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 10-Components/06-popover
+  example: 01-popover-target.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Popover Target | phpkingdom.com</title>
+  <link rel="stylesheet" href="01-popover-target.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Popover Target</h1>
+    <p class="meta">popovertarget opens a popover without custom JavaScript.</p>
+    <div class="demo">
+      <button class="btn" type="button" popovertarget="note">Show note</button>
+      <div id="note" popover>
+        <p>This note sits in the top layer.</p>
+      </div>
+    </div>
+    <pre><code>&lt;button popovertarget=&quot;note&quot;&gt;Show note&lt;/button&gt;
+&lt;div id=&quot;note&quot; popover&gt;This note sits in the top layer.&lt;/div&gt;</code></pre>
+    <p class="note">The popover attribute makes the element top-layer and light-dismiss.</p>
+  </div>
+</body>
+</html>

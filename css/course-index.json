@@ -296,6 +296,10 @@
         {
           "href": "/tutorials/css/ui-pieces",
           "label": "Ui Pieces"
+        },
+        {
+          "href": "/tutorials/css/popover",
+          "label": "Popover"
         }
       ]
     },

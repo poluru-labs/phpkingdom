@@ -1,0 +1,37 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 10-Components/06-popover
+  example: 05-action-menu.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Action Menu | phpkingdom.com</title>
+  <link rel="stylesheet" href="05-action-menu.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Action Menu</h1>
+    <p class="meta">A popover can hold a small list of actions.</p>
+    <div class="demo">
+      <button class="btn" type="button" popovertarget="menu">Lesson menu</button>
+      <div id="menu" popover>
+        <ul>
+          <li><a href="../01-common-components/01-button.html">Buttons</a></li>
+          <li><a href="../04-navigation/01-navbar.html">Navbar</a></li>
+          <li><a href="01-popover-target.html">Popover target</a></li>
+        </ul>
+      </div>
+    </div>
+    <pre><code>#menu ul { list-style: none; margin: 0; padding: 0; }
+#menu a { display: block; padding: .45rem .2rem; }</code></pre>
+    <p class="note">Links inside the popover are normal focusable controls.</p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 10-Components/06-popover
+  example: 03-backdrop.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Popover Backdrop | phpkingdom.com</title>
+  <link rel="stylesheet" href="03-backdrop.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Popover Backdrop</h1>
+    <p class="meta">::backdrop styles the rest of the page while a popover is open.</p>
+    <div class="demo">
+      <button class="btn" type="button" popovertarget="sheet">Open sheet</button>
+      <div id="sheet" popover>
+        <h2>Lesson sheet</h2>
+        <p>The page behind this sheet is dimmed with ::backdrop.</p>
+      </div>
+    </div>
+    <pre><code>[popover]::backdrop { background: rgb(15 23 42 / .4); }</code></pre>
+    <p class="note">Keep backdrop contrast gentle so the popover remains the focus.</p>
+  </div>
+</body>
+</html>
