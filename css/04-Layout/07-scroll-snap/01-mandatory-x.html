@@ -1,0 +1,32 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 04-Layout/07-scroll-snap
+  example: 01-mandatory-x.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Mandatory Horizontal Snap | phpkingdom.com</title>
+  <link rel="stylesheet" href="01-mandatory-x.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Mandatory Horizontal Snap</h1>
+    <p class="meta">scroll-snap-type: x mandatory stops on a card.</p>
+    <div class="demo">
+      <div class="scroller" tabindex="0">
+        <article>Basics</article><article>Layout</article><article>Flexbox</article><article>Grid</article><article>Type</article>
+      </div>
+    </div>
+    <pre><code>.scroller { scroll-snap-type: x mandatory; }
+.scroller article { scroll-snap-align: center; }</code></pre>
+    <p class="note">Scroll sideways. The scroller rests on a card instead of between them.</p>
+  </div>
+</body>
+</html>

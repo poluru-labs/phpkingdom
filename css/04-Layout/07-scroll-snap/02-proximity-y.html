@@ -1,0 +1,32 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 04-Layout/07-scroll-snap
+  example: 02-proximity-y.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Proximity Vertical Snap | phpkingdom.com</title>
+  <link rel="stylesheet" href="02-proximity-y.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Proximity Vertical Snap</h1>
+    <p class="meta">proximity snaps only when the scroll position is already close to a section.</p>
+    <div class="demo">
+      <div class="frame" tabindex="0">
+        <section>Introduction</section><section>Selectors</section><section>Box model</section><section>Cascade</section>
+      </div>
+    </div>
+    <pre><code>.frame { height: 220px; overflow-y: auto; scroll-snap-type: y proximity; }
+.frame section { scroll-snap-align: start; }</code></pre>
+    <p class="note">Scroll inside the frame. A section catches when you release near its edge.</p>
+  </div>
+</body>
+</html>

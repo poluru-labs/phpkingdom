@@ -1,0 +1,31 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 04-Layout/07-scroll-snap
+  example: 04-scroll-padding.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Scroll Padding | phpkingdom.com</title>
+  <link rel="stylesheet" href="04-scroll-padding.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Scroll Padding</h1>
+    <p class="meta">scroll-padding-inline keeps the snapped card clear of the edge.</p>
+    <div class="demo">
+      <div class="scroller" tabindex="0">
+        <article>01</article><article>02</article><article>03</article><article>04</article><article>05</article>
+      </div>
+    </div>
+    <pre><code>.scroller { scroll-padding-inline: 1.25rem; }</code></pre>
+    <p class="note">The gutter is part of the snap position, so the card does not sit under the fade.</p>
+  </div>
+</body>
+</html>

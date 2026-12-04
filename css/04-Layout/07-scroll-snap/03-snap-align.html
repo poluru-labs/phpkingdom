@@ -1,0 +1,31 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 04-Layout/07-scroll-snap
+  example: 03-snap-align.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Snap Align | phpkingdom.com</title>
+  <link rel="stylesheet" href="03-snap-align.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Snap Align</h1>
+    <p class="meta">start, center, and end choose which edge meets the scroller.</p>
+    <div class="demo">
+      <div class="scroller start" tabindex="0"><article>start</article><article>start</article><article>start</article></div>
+      <div class="scroller center" tabindex="0"><article>center</article><article>center</article><article>center</article></div>
+    </div>
+    <pre><code>.start article { scroll-snap-align: start; }
+.center article { scroll-snap-align: center; }</code></pre>
+    <p class="note">Each row uses a different scroll-snap-align so the resting edge changes.</p>
+  </div>
+</body>
+</html>

@@ -102,6 +102,10 @@
         {
           "href": "/tutorials/css/logical-properties",
           "label": "Logical Properties"
+        },
+        {
+          "href": "/tutorials/css/scroll-snap",
+          "label": "Scroll Snap"
         }
       ]
     },

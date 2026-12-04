@@ -1,0 +1,31 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 04-Layout/07-scroll-snap
+  example: 05-snap-stop.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Snap Stop | phpkingdom.com</title>
+  <link rel="stylesheet" href="05-snap-stop.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Snap Stop</h1>
+    <p class="meta">scroll-snap-stop: always forces a stop on each item during a fling.</p>
+    <div class="demo">
+      <div class="scroller" tabindex="0">
+        <article>A</article><article>B</article><article>C</article><article>D</article><article>E</article><article>F</article>
+      </div>
+    </div>
+    <pre><code>.scroller article { scroll-snap-stop: always; }</code></pre>
+    <p class="note">Compare a fast swipe here with the mandatory row, which can skip cards.</p>
+  </div>
+</body>
+</html>
