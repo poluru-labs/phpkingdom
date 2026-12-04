@@ -1,0 +1,45 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Reftable Refs
+topic title: Init with reftable
+content type: Example
+item number: 01
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Init with reftable | phpkingdom.com</title>
+  <link rel="stylesheet" href="01-init-reftable.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 01</span>
+    <h1>Init with reftable</h1>
+    <p><strong>Section:</strong> Reftable Refs</p>
+    <p><a href="../../index.html">← Reftable Refs</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git init --ref-format=reftable workshop
+cd workshop
+git rev-parse --show-ref-format
+ls .git/reftable</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>Git 2.45 and newer accept --ref-format=reftable.
+The files backend stores one file per ref under .git/refs. Reftable stores them in .git/reftable.
+branch, switch, tag, and commit work the same way. Only the storage changed.
+--show-ref-format prints files or reftable.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Reftable Refs
+topic title: Migrate an existing repo
+content type: Example
+item number: 04
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Migrate an existing repo | phpkingdom.com</title>
+  <link rel="stylesheet" href="04-migrate-refs.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 04</span>
+    <h1>Migrate an existing repo</h1>
+    <p><strong>Section:</strong> Reftable Refs</p>
+    <p><a href="../../index.html">← Reftable Refs</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git status
+git refs migrate --ref-format=reftable
+git rev-parse --show-ref-format
+git for-each-ref refs/heads</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>Run the migration when no other Git command is using the repository.
+status should be clean enough that you are not in the middle of a merge or rebase.
+migrate rewrites ref storage. The commits themselves stay the same objects.
+Confirm with --show-ref-format and by listing heads afterward.</code></pre>
+      </section>
+    </div>
+    <p class="note">Do this on a clone you can throw away first. An older Git cannot open a reftable repository.</p>
+  </main>
+</body>
+</html>

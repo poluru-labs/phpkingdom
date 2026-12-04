@@ -1472,6 +1472,27 @@
           "label": "Quit or abort a merge"
         }
       ]
+    },
+    {
+      "title": "Reftable Refs",
+      "items": [
+        {
+          "href": "/tutorials/git/reftable-init",
+          "label": "Init with reftable"
+        },
+        {
+          "href": "/tutorials/git/reftable-when",
+          "label": "When reftable helps"
+        },
+        {
+          "href": "/tutorials/git/reftable-list",
+          "label": "List refs"
+        },
+        {
+          "href": "/tutorials/git/reftable-migrate",
+          "label": "Migrate an existing repo"
+        }
+      ]
     }
   ]
 }
