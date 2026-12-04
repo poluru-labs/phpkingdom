@@ -1,0 +1,31 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 09-Advanced/14-registered-properties
+  example: 02-animate-angle.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Animate an Angle | phpkingdom.com</title>
+  <link rel="stylesheet" href="02-animate-angle.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Animate an Angle</h1>
+    <p class="meta">A registered angle can run inside @keyframes.</p>
+    <div class="demo">
+      <div class="orb" role="img" aria-label="Rotating conic gradient"></div>
+    </div>
+    <pre><code>@property --turn { syntax: &quot;&lt;angle&gt;&quot;; inherits: false; initial-value: 0deg; }
+.orb { animation: spin 4s linear infinite; }
+@keyframes spin { to { --turn: 360deg; } }</code></pre>
+    <p class="note">The conic gradient rotates because --turn is an angle, not an untyped token.</p>
+  </div>
+</body>
+</html>

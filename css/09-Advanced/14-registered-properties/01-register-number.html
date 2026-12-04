@@ -1,0 +1,35 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 09-Advanced/14-registered-properties
+  example: 01-register-number.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Register a Number | phpkingdom.com</title>
+  <link rel="stylesheet" href="01-register-number.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Register a Number</h1>
+    <p class="meta">@property gives a custom property a syntax, an initial value, and inheritance.</p>
+    <div class="demo">
+      <p class="swatch">Hover the swatch</p>
+    </div>
+    <pre><code>@property --hue {
+  syntax: &quot;&lt;number&gt;&quot;;
+  inherits: false;
+  initial-value: 174;
+}
+.swatch { transition: --hue .5s ease; }
+.swatch:hover { --hue: 12; }</code></pre>
+    <p class="note">Without a syntax, custom properties animate as discrete strings. A number can interpolate.</p>
+  </div>
+</body>
+</html>

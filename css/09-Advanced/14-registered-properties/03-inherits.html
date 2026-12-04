@@ -1,0 +1,32 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 09-Advanced/14-registered-properties
+  example: 03-inherits.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>inherits: false | phpkingdom.com</title>
+  <link rel="stylesheet" href="03-inherits.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>inherits: false</h1>
+    <p class="meta">inherits: false keeps the property at its initial value instead of taking the parent's value.</p>
+    <div class="demo">
+      <div class="parent">
+        Parent hue 200
+        <div class="child">Child uses the initial hue</div>
+      </div>
+    </div>
+    <pre><code>@property --hue { syntax: &quot;&lt;number&gt;&quot;; inherits: false; initial-value: 174; }</code></pre>
+    <p class="note">The parent sets --hue. The child does not inherit it, so it stays on the initial value until hovered.</p>
+  </div>
+</body>
+</html>

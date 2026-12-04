@@ -19,7 +19,7 @@ Regenerate / upgrade with:
 python3 upgrade_css.py
 ```
 
-Last upgrade touched ~141 new lesson files; topic HTML count ≈ 306.
+Last upgrade added eight feature packs (40 lessons): nesting, anchor positioning, view transitions, scroll snap, light-dark(), popover, text-wrap, and @property. Topic HTML count ≈ 346.
 
 ## Feature additions
 
@@ -30,6 +30,7 @@ Last upgrade touched ~141 new lesson files; topic HTML count ≈ 306.
 - **light-dark()** — scheme-aware colors in `09-Advanced/13-light-dark`.
 - **Popover** — Popover API styling in `10-Components/06-popover`.
 - **text-wrap** — balance, pretty, nowrap, and stable in `03-Text/05-text-wrap`.
+- **@property** — typed custom properties in `09-Advanced/14-registered-properties`.
 
 ## Assets
 

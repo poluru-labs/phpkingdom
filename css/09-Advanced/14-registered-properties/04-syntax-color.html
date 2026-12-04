@@ -1,0 +1,31 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 09-Advanced/14-registered-properties
+  example: 04-syntax-color.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Syntax color | phpkingdom.com</title>
+  <link rel="stylesheet" href="04-syntax-color.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Syntax color</h1>
+    <p class="meta">syntax: "<color>" lets a custom property interpolate in color space.</p>
+    <div class="demo">
+      <p class="card">Hover for a mixed accent</p>
+    </div>
+    <pre><code>@property --fill { syntax: &quot;&lt;color&gt;&quot;; inherits: false; initial-value: #0f766e; }
+.card { transition: --fill .45s; }
+.card:hover { --fill: #b45309; }</code></pre>
+    <p class="note">Hover the card. The registered color blends instead of snapping.</p>
+  </div>
+</body>
+</html>

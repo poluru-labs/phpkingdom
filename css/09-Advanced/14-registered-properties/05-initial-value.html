@@ -1,0 +1,31 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 09-Advanced/14-registered-properties
+  example: 05-initial-value.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Initial Value | phpkingdom.com</title>
+  <link rel="stylesheet" href="05-initial-value.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Initial Value</h1>
+    <p class="meta">initial-value is required when the syntax is not universal.</p>
+    <div class="demo">
+      <div class="track"><div class="bar"></div></div>
+      <div class="track"><div class="bar wide"></div></div>
+    </div>
+    <pre><code>@property --pct { syntax: &quot;&lt;percentage&gt;&quot;; inherits: false; initial-value: 35%; }
+.wide { --pct: 80%; }</code></pre>
+    <p class="note">The bar width is the initial value until the wide class changes it.</p>
+  </div>
+</body>
+</html>

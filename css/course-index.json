@@ -275,6 +275,10 @@
         {
           "href": "/tutorials/css/light-dark",
           "label": "Light Dark"
+        },
+        {
+          "href": "/tutorials/css/registered-properties",
+          "label": "Registered Properties"
         }
       ]
     },
