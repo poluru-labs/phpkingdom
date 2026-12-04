@@ -30,6 +30,12 @@ Dashboard: Bootstrap 5 + Bootstrap Icons + Devicons · brand **PHPKINGDOM** `#DA
 - External sibling `.css` / `.js` assets (no embedded page chrome styles/scripts by default)
 - Ready for phpkingdom.com publishing and local browsing
 
+## Recent additions
+
+### CSS
+
+The [CSS course](css/README.md) adds eight packs (40 lessons): nesting, anchor positioning, view transitions, scroll snap, `light-dark()`, the Popover API, `text-wrap`, and `@property`.
+
 ## Repository layout
 
 | Path | Purpose |
@@ -56,8 +62,8 @@ Lesson pages keep markup in `.html` and move presentation/behavior to sibling fi
 | Metric | Count |
 | --- | ---: |
 | Courses | 35 |
-| Topics | 3,862 |
-| Examples | 85,907 |
+| Topics | 3,870 |
+| Examples | 85,947 |
 | Exercises | 1,325 |
 | Templates | 875 |
 
@@ -70,7 +76,7 @@ Lesson pages keep markup in `.html` and move presentation/behavior to sibling fi
 | [Authentication](authentication/README.md) | 415 | 10,375 · [open](authentication/01-authentication-basics/04-how-authentication-works/examples/) | 25 · [open](authentication/82-Exercises/index.html) | 25 · [open](authentication/83-Templates/index.html) |
 | [AWS Lambda with Node.js](aws-lamda-node/README.md) | 165 | 4,125 · [open](aws-lamda-node/01-aws-lambda-basics/01-introduction/examples/) | 25 · [open](aws-lamda-node/32-Exercises/index.html) | 25 · [open](aws-lamda-node/33-Templates/index.html) |
 | [Bootstrap](bootstrap/README.md) | 60 | 300 · [open](bootstrap/01-basics/index.html) | 25 · [open](bootstrap/12-Exercises/index.html) | 25 · [open](bootstrap/13-Templates/index.html) |
-| [CSS](css/README.md) | 61 | 376 · [open](css/01-Basics/01-introduction/01-what-is-css.html) | 25 · [open](css/13-Exercises/index.html) | 25 · [open](css/15-Templates/index.html) |
+| [CSS](css/README.md) | 69 | 416 · [open](css/01-Basics/01-introduction/01-what-is-css.html) | 25 · [open](css/13-Exercises/index.html) | 25 · [open](css/15-Templates/index.html) |
 | [Cypress](cypress/README.md) | 73 | 1,825 · [open](cypress/01-basics/03-setup/examples/) | 25 · [open](cypress/16-Exercises/index.html) | 25 · [open](cypress/17-Templates/index.html) |
 | [Design System](design-systems/README.md) | 176 | 4,400 · [open](design-systems/01-design-system-basics/03-what-is-a-design-system/examples/) | 25 · [open](design-systems/35-Exercises/index.html) | 25 · [open](design-systems/36-Templates/index.html) |
 | [Amazon DynamoDB with Node.js](dynamodb/README.md) | 245 | 6,125 · [open](dynamodb/01-dynamodb-basics/04-how-dynamodb-works/examples/) | 25 · [open](dynamodb/49-Exercises/index.html) | 25 · [open](dynamodb/50-Templates/index.html) |
