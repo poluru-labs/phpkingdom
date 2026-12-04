@@ -1325,6 +1325,27 @@
           "label": "Forget a resolution"
         }
       ]
+    },
+    {
+      "title": "Git Attributes",
+      "items": [
+        {
+          "href": "/tutorials/git/attributes-eol",
+          "label": "Text and line endings"
+        },
+        {
+          "href": "/tutorials/git/attributes-generated",
+          "label": "Generated files"
+        },
+        {
+          "href": "/tutorials/git/attributes-union",
+          "label": "Union merge"
+        },
+        {
+          "href": "/tutorials/git/attributes-diff",
+          "label": "Suppress noisy diffs"
+        }
+      ]
     }
   ]
 }

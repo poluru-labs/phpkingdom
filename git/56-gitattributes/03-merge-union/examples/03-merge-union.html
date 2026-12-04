@@ -1,0 +1,45 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Git Attributes
+topic title: Union merge
+content type: Example
+item number: 03
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Union merge | phpkingdom.com</title>
+  <link rel="stylesheet" href="03-merge-union.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 03</span>
+    <h1>Union merge</h1>
+    <p><strong>Section:</strong> Git Attributes</p>
+    <p><a href="../../index.html">← Git Attributes</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code># .gitattributes
+CHANGELOG.md merge=union
+
+git merge feature/notes</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>union writes the lines from both sides and does not try to order them.
+It fits append-only text such as a changelog.
+Do not set it on JSON, YAML, or source files. The result can be syntactically invalid.</code></pre>
+      </section>
+    </div>
+    <p class="note">A union merge can hide a real conflict. Read the file after the merge.</p>
+  </main>
+</body>
+</html>

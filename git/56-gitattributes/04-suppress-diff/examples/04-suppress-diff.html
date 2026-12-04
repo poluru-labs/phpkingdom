@@ -1,0 +1,45 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Git Attributes
+topic title: Suppress noisy diffs
+content type: Example
+item number: 04
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Suppress noisy diffs | phpkingdom.com</title>
+  <link rel="stylesheet" href="04-suppress-diff.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 04</span>
+    <h1>Suppress noisy diffs</h1>
+    <p><strong>Section:</strong> Git Attributes</p>
+    <p><a href="../../index.html">← Git Attributes</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code># .gitattributes
+*.min.js -diff
+
+git diff
+git check-attr diff -- dist/app.min.js</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>-diff tells Git there is no useful textual diff for that path.
+The blob is still stored and still changes between commits.
+check-attr shows the attribute Git actually applied.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

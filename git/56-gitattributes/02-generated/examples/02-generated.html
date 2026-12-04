@@ -1,0 +1,43 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Git Attributes
+topic title: Generated files
+content type: Example
+item number: 02
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Generated files | phpkingdom.com</title>
+  <link rel="stylesheet" href="02-generated.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 02</span>
+    <h1>Generated files</h1>
+    <p><strong>Section:</strong> Git Attributes</p>
+    <p><a href="../../index.html">← Git Attributes</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code># .gitattributes
+package-lock.json linguist-generated=true
+dist/** linguist-generated=true</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>linguist-generated is a GitHub Linguist hint. Git itself still versions the file.
+Use it for files humans should not review line by line.
+It does not replace .gitignore. Ignored files are not in the repo at all.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
