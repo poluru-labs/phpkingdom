@@ -1,0 +1,45 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Commit Trailers
+topic title: git commit -s
+content type: Example
+item number: 02
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>git commit -s | phpkingdom.com</title>
+  <link rel="stylesheet" href="02-signoff.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 02</span>
+    <h1>git commit -s</h1>
+    <p><strong>Section:</strong> Commit Trailers</p>
+    <p><a href="../../index.html">← Commit Trailers</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git config --get user.name
+git config --get user.email
+git commit -s
+git log -1 --format=&#x27;%(trailers)&#x27;</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>-s is short for --signoff.
+The line is Signed-off-by: &lt;user.name&gt; &lt;user.email&gt;.
+%(trailers) prints only the footer, which makes it easy to check the result.
+Sign-off means whatever the project says it means. Read that policy before you add the trailer.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

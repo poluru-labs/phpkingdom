@@ -5,8 +5,8 @@ Generated tutorial content for phpkingdom.com.
 - Author: Subrahmanyam Poluru
 - Email: mail.polurus@gmail.com
 - Website: polurus.com
-- Sections: 61
-- Topics: 297
+- Sections: 62
+- Topics: 301
 - Files per topic: 25 examples, 25 exercises, 25 templates
 
 Examples are topic-aware (init, branch, merge, rebase, hooks, LFS, worktrees, gh, CI, and more).
@@ -41,6 +41,7 @@ Hand-written packs in sections 53–64. They sit beside the generated lessons an
 - **Stacked rebase** — `--update-refs` and `--exec` in [`61-rebase-update-refs`](61-rebase-update-refs/index.html).
 - **Merge strategies** — zdiff3 markers, histogram diffs, and ort in [`62-merge-strategies`](62-merge-strategies/index.html).
 - **Reftable refs** — the reftable backend and migrating a quiet clone in [`63-reftable`](63-reftable/index.html).
+- **Commit trailers** — `Signed-off-by` and `--trailer` in [`64-commit-trailers`](64-commit-trailers/index.html).
 
 ## Course practice packs
 

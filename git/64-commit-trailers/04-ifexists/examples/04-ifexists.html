@@ -1,0 +1,44 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Commit Trailers
+topic title: Skip duplicate trailers
+content type: Example
+item number: 04
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Skip duplicate trailers | phpkingdom.com</title>
+  <link rel="stylesheet" href="04-ifexists.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 04</span>
+    <h1>Skip duplicate trailers</h1>
+    <p><strong>Section:</strong> Commit Trailers</p>
+    <p><a href="../../index.html">← Commit Trailers</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git config --global trailer.ifexists addIfDifferent
+git commit --trailer &quot;Reviewed-by: Ada Lovelace &lt;ada@example.com&gt;&quot; \
+           --trailer &quot;Reviewed-by: Ada Lovelace &lt;ada@example.com&gt;&quot;
+git log -1 --format=&#x27;%(trailers)&#x27;</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>addIfDifferent adds the trailer only when that exact line is not already in the footer.
+The default, addIfDifferentNeighbor, still adds a duplicate if another trailer sits between the two copies.
+ifexists does not look at trailers in older commits. It only looks at the message being written.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

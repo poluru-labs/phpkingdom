@@ -1,0 +1,44 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Commit Trailers
+topic title: git commit --trailer
+content type: Example
+item number: 01
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>git commit --trailer | phpkingdom.com</title>
+  <link rel="stylesheet" href="01-trailer-flag.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 01</span>
+    <h1>git commit --trailer</h1>
+    <p><strong>Section:</strong> Commit Trailers</p>
+    <p><a href="../../index.html">← Commit Trailers</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git add src/app.js
+git commit --trailer &quot;Reviewed-by: Ada Lovelace &lt;ada@example.com&gt;&quot;
+git log -1 --format=&#x27;%B&#x27;</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>A trailer is a Token: value line in the footer, after a blank line that separates it from the body.
+--trailer places the line in that block for you.
+Repeat the flag to add more than one trailer.
+The token is free text. Projects usually agree on Reviewed-by, Acked-by, and Signed-off-by.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

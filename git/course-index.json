@@ -1493,6 +1493,27 @@
           "label": "Migrate an existing repo"
         }
       ]
+    },
+    {
+      "title": "Commit Trailers",
+      "items": [
+        {
+          "href": "/tutorials/git/commit-trailer",
+          "label": "git commit --trailer"
+        },
+        {
+          "href": "/tutorials/git/commit-signoff",
+          "label": "git commit -s"
+        },
+        {
+          "href": "/tutorials/git/interpret-trailers",
+          "label": "git interpret-trailers"
+        },
+        {
+          "href": "/tutorials/git/trailer-ifexists",
+          "label": "Skip duplicate trailers"
+        }
+      ]
     }
   ]
 }
