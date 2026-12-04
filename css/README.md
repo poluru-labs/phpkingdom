@@ -24,6 +24,7 @@ Last upgrade touched ~141 new lesson files; topic HTML count ≈ 306.
 ## Feature additions
 
 - **Nesting** — native CSS nesting in `09-Advanced/11-nesting`.
+- **Anchor positioning** — tooltips and badges in `09-Advanced/12-anchor-positioning`.
 
 ## Assets
 

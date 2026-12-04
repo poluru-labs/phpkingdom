@@ -1,0 +1,37 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 09-Advanced/12-anchor-positioning
+  example: 04-position-try.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Position Try Fallbacks | phpkingdom.com</title>
+  <link rel="stylesheet" href="04-position-try.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Position Try Fallbacks</h1>
+    <p class="meta">position-try-fallbacks flips the tooltip when it would overflow.</p>
+    <div class="demo">
+      <div class="stage edge">
+        <button class="trigger" type="button">Overflow</button>
+        <p class="tip">Flips when the preferred side does not fit.</p>
+      </div>
+    </div>
+    <pre><code>.tip {
+  position: fixed;
+  position-anchor: --flip;
+  position-area: top;
+  position-try-fallbacks: flip-block;
+}</code></pre>
+    <p class="note">flip-block tries the opposite block side. Shrink the window or scroll the button near the top edge to see it.</p>
+  </div>
+</body>
+</html>

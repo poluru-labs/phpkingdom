@@ -1,0 +1,39 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 09-Advanced/12-anchor-positioning
+  example: 01-anchor-name.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Anchor Name | phpkingdom.com</title>
+  <link rel="stylesheet" href="01-anchor-name.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Anchor Name</h1>
+    <p class="meta">anchor-name names an element. The tooltip attaches with position-anchor.</p>
+    <div class="demo">
+      <div class="stage">
+        <button class="trigger" type="button">Lessons</button>
+        <p class="tip">40 new feature lessons</p>
+      </div>
+    </div>
+    <pre><code>.trigger { anchor-name: --lessons; }
+.tip {
+  position: absolute;
+  position-anchor: --lessons;
+  top: anchor(bottom);
+  left: anchor(left);
+  margin-top: .45rem;
+}</code></pre>
+    <p class="note">If anchor positioning is unavailable, the tooltip falls back to normal flow under the button.</p>
+  </div>
+</body>
+</html>

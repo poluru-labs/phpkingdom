@@ -1,0 +1,36 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 09-Advanced/12-anchor-positioning
+  example: 02-position-area.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Position Area | phpkingdom.com</title>
+  <link rel="stylesheet" href="02-position-area.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Position Area</h1>
+    <p class="meta">position-area places a box on a side of its anchor in one declaration.</p>
+    <div class="demo">
+      <div class="stage tall">
+        <button class="trigger" type="button">Grid</button>
+        <p class="tip">Opens the grid track</p>
+      </div>
+    </div>
+    <pre><code>.tip {
+  position: absolute;
+  position-anchor: --lessons;
+  position-area: block-end;
+}</code></pre>
+    <p class="note">position-area sets the insets for you. Do not also set top or left on the same box.</p>
+  </div>
+</body>
+</html>

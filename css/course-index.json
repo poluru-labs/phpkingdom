@@ -255,6 +255,10 @@
         {
           "href": "/tutorials/css/nesting",
           "label": "Nesting"
+        },
+        {
+          "href": "/tutorials/css/anchor-positioning",
+          "label": "Anchor Positioning"
         }
       ]
     },
