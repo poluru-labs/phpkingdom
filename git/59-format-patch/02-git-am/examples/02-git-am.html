@@ -1,0 +1,44 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Format Patch
+topic title: git am
+content type: Example
+item number: 02
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>git am | phpkingdom.com</title>
+  <link rel="stylesheet" href="02-git-am.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 02</span>
+    <h1>git am</h1>
+    <p><strong>Section:</strong> Format Patch</p>
+    <p><a href="../../index.html">← Format Patch</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git checkout -b review/feature
+git am patches/*.patch
+git log --oneline main..HEAD</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>am creates a commit for each patch and keeps the author from the patch.
+On a conflict, fix the files, git add them, then git am --continue.
+git am --abort returns the branch to the commit where am started.</code></pre>
+      </section>
+    </div>
+    <p class="note">Apply patches on a new branch. git am --abort is the way back if the series was the wrong one.</p>
+  </main>
+</body>
+</html>

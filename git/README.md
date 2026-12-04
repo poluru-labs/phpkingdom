@@ -5,8 +5,8 @@ Generated tutorial content for phpkingdom.com.
 - Author: Subrahmanyam Poluru
 - Email: mail.polurus@gmail.com
 - Website: polurus.com
-- Sections: 56
-- Topics: 277
+- Sections: 57
+- Topics: 281
 - Files per topic: 25 examples, 25 exercises, 25 templates
 
 Examples are topic-aware (init, branch, merge, rebase, hooks, LFS, worktrees, gh, CI, and more).
@@ -36,6 +36,7 @@ Hand-written packs in sections 53–64. They sit beside the generated lessons an
 - **Git attributes** — line endings, generated files, and merge rules in [`56-gitattributes`](56-gitattributes/index.html).
 - **Conditional config** — `includeIf` identities in [`57-conditional-config`](57-conditional-config/index.html).
 - **Revision ranges** — double-dot, triple-dot, and pickaxe search in [`58-revision-ranges`](58-revision-ranges/index.html).
+- **Format-patch** — export and apply mailbox patches in [`59-format-patch`](59-format-patch/index.html).
 
 ## Course practice packs
 

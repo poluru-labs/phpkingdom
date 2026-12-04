@@ -1,0 +1,42 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Format Patch
+topic title: Cover letter
+content type: Example
+item number: 03
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>Cover letter | phpkingdom.com</title>
+  <link rel="stylesheet" href="03-cover-letter.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 03</span>
+    <h1>Cover letter</h1>
+    <p><strong>Section:</strong> Format Patch</p>
+    <p><a href="../../index.html">← Format Patch</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git format-patch --cover-letter --subject-prefix=&quot;PATCH phpkingdom&quot; main -o patches/
+ls patches</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>The cover letter is 0000-cover-letter.patch. Edit the subject and the blurb before you send the series.
+The other files stay numbered in commit order.
+--subject-prefix replaces the default [PATCH] tag.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

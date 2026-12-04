@@ -1388,6 +1388,27 @@
           "label": "Regex pickaxe and follow"
         }
       ]
+    },
+    {
+      "title": "Format Patch",
+      "items": [
+        {
+          "href": "/tutorials/git/format-patch",
+          "label": "git format-patch"
+        },
+        {
+          "href": "/tutorials/git/git-am",
+          "label": "git am"
+        },
+        {
+          "href": "/tutorials/git/cover-letter",
+          "label": "Cover letter"
+        },
+        {
+          "href": "/tutorials/git/request-pull",
+          "label": "git request-pull"
+        }
+      ]
     }
   ]
 }

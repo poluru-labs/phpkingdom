@@ -1,0 +1,44 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Format Patch
+topic title: git request-pull
+content type: Example
+item number: 04
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>git request-pull | phpkingdom.com</title>
+  <link rel="stylesheet" href="04-request-pull.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 04</span>
+    <h1>git request-pull</h1>
+    <p><strong>Section:</strong> Format Patch</p>
+    <p><a href="../../index.html">← Format Patch</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git push origin feature/login
+git request-pull main \
+  https://github.com/poluru-labs/phpkingdom.git \
+  feature/login</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>request-pull compares the start commit (main) with the tip you name.
+The URL must be a repository the reviewer can fetch. The branch has to be pushed first.
+The output is a message you can paste. It does not open a pull request by itself.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
