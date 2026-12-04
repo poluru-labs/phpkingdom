@@ -5,8 +5,8 @@ Generated tutorial content for phpkingdom.com.
 - Author: Subrahmanyam Poluru
 - Email: mail.polurus@gmail.com
 - Website: polurus.com
-- Sections: 50
-- Topics: 253
+- Sections: 51
+- Topics: 257
 - Files per topic: 25 examples, 25 exercises, 25 templates
 
 Examples are topic-aware (init, branch, merge, rebase, hooks, LFS, worktrees, gh, CI, and more).
@@ -25,6 +25,12 @@ Regenerate with:
 python3 generate_git_tutorials.py
 python3 generate_git_extra.py
 ```
+
+## Feature additions
+
+Hand-written packs in sections 53–64. They sit beside the generated lessons and are not rewritten by the generators above.
+
+- **Patch staging** — hunk-level add, edit, restore, and reset in [`53-patch-staging`](53-patch-staging/index.html).
 
 ## Course practice packs
 

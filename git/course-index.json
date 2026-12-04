@@ -1262,6 +1262,27 @@
           "label": "Git CI/CD Workflow"
         }
       ]
+    },
+    {
+      "title": "Patch Staging",
+      "items": [
+        {
+          "href": "/tutorials/git/patch-add",
+          "label": "git add --patch"
+        },
+        {
+          "href": "/tutorials/git/patch-edit",
+          "label": "git add --edit"
+        },
+        {
+          "href": "/tutorials/git/patch-restore",
+          "label": "git restore --patch"
+        },
+        {
+          "href": "/tutorials/git/patch-reset",
+          "label": "git reset --patch"
+        }
+      ]
     }
   ]
 }
