@@ -267,6 +267,10 @@
         {
           "href": "/tutorials/css/anchor-positioning",
           "label": "Anchor Positioning"
+        },
+        {
+          "href": "/tutorials/css/light-dark",
+          "label": "Light Dark"
         }
       ]
     },

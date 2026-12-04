@@ -1,0 +1,34 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 09-Advanced/13-light-dark
+  example: 04-shadows.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Scheme Shadows | phpkingdom.com</title>
+  <link rel="stylesheet" href="04-shadows.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Scheme Shadows</h1>
+    <p class="meta">Shadows that read on white are too faint on near-black.</p>
+    <div class="demo">
+      <div class="pair">
+        <article class="card light">Light elevation</article>
+        <article class="card dark">Dark elevation</article>
+      </div>
+    </div>
+    <pre><code>.card {
+  box-shadow: light-dark(0 8px 24px rgb(15 23 42 / .12), 0 8px 24px rgb(0 0 0 / .45));
+}</code></pre>
+    <p class="note">light-dark() can return a whole shadow value, not only a flat color.</p>
+  </div>
+</body>
+</html>

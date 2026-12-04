@@ -1,0 +1,32 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 09-Advanced/13-light-dark
+  example: 05-fallback.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>light-dark Fallback | phpkingdom.com</title>
+  <link rel="stylesheet" href="05-fallback.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>light-dark Fallback</h1>
+    <p class="meta">@supports supplies plain colors when light-dark() is missing.</p>
+    <div class="demo">
+      <p class="chip">Accent chip</p>
+    </div>
+    <pre><code>.chip { background: #ccfbf1; color: #134e4a; }
+@supports (color: light-dark(white, black)) {
+  .chip { background: light-dark(#ccfbf1, #134e4a); color: light-dark(#134e4a, #ccfbf1); }
+}</code></pre>
+    <p class="note">Put the fallback first. Supporting browsers replace it.</p>
+  </div>
+</body>
+</html>

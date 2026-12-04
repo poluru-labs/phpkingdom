@@ -1,0 +1,34 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 09-Advanced/13-light-dark
+  example: 02-forced-schemes.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Forced Schemes | phpkingdom.com</title>
+  <link rel="stylesheet" href="02-forced-schemes.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Forced Schemes</h1>
+    <p class="meta">A subtree can force light or dark with color-scheme on itself.</p>
+    <div class="demo">
+      <div class="pair">
+        <article class="panel light"><h2>Light</h2><p>Forced color-scheme: light.</p></article>
+        <article class="panel dark"><h2>Dark</h2><p>Forced color-scheme: dark.</p></article>
+      </div>
+    </div>
+    <pre><code>.light { color-scheme: light; }
+.dark { color-scheme: dark; }
+.panel { background: light-dark(#fff, #111827); color: light-dark(#111827, #f8fafc); }</code></pre>
+    <p class="note">Both panels call the same light-dark() values. The scheme on the panel decides the result.</p>
+  </div>
+</body>
+</html>
