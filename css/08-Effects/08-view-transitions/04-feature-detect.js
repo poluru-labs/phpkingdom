@@ -1,14 +1,11 @@
 const status = document.querySelector("#status");
 document.querySelector("#swap").addEventListener("click", () => {
-  const update = () => {
-    status.textContent = "DOM updated at " + new Date().toLocaleTimeString();
-  };
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (!reduce && typeof document.startViewTransition === "function") {
-    document.startViewTransition(update);
-    status.dataset.mode = "transition";
-  } else {
-    update();
-    status.dataset.mode = reduce ? "reduced" : "instant";
-  }
+  const canTransition = typeof document.startViewTransition === "function";
+  const mode = reduce ? "reduced motion" : (canTransition ? "view transition" : "instant fallback");
+  const update = () => {
+    status.textContent = "Updated at " + new Date().toLocaleTimeString() + " via " + mode + ".";
+  };
+  if (!reduce && canTransition) document.startViewTransition(update);
+  else update();
 });

@@ -23,10 +23,9 @@
       <button class="btn" id="swap" type="button">Run update</button>
       <p id="status">Waiting for a click.</p>
     </div>
-    <pre><code>const reduce = matchMedia(&quot;(prefers-reduced-motion: reduce)&quot;).matches;
-if (!reduce &amp;&amp; document.startViewTransition) {
-  document.startViewTransition(update);
-}</code></pre>
+    <pre><code>const mode = reduce ? &quot;reduced motion&quot; : (canTransition ? &quot;view transition&quot; : &quot;instant fallback&quot;);
+status.textContent = &quot;Updated at &quot; + time + &quot; via &quot; + mode + &quot;.&quot;;
+if (!reduce &amp;&amp; canTransition) document.startViewTransition(update);</code></pre>
     <p class="note">The status line reports which path the button took.</p>
   </div>
   <script src="04-feature-detect.js"></script>
