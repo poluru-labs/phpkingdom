@@ -1,0 +1,44 @@
+<!--
+sitename: phpkingdom.com
+author name: Subrahmanyam Poluru
+Email: mail.polurus@gmail.com
+autor website: polurus.com
+course title: Git Tutorials
+section title: Fixup and Autosquash
+topic title: git commit --fixup
+content type: Example
+item number: 01
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Subrahmanyam Poluru" />
+  <title>git commit --fixup | phpkingdom.com</title>
+  <link rel="stylesheet" href="01-commit-fixup.css" />
+</head>
+<body>
+  <main>
+    <span class="meta">Example 01</span>
+    <h1>git commit --fixup</h1>
+    <p><strong>Section:</strong> Fixup and Autosquash</p>
+    <p><a href="../../index.html">← Fixup and Autosquash</a></p>
+    <div class="two-col">
+      <section>
+        <h2>Git Commands</h2>
+        <pre><code>git log --oneline -5
+git add src/login.js
+git commit --fixup a1b2c3d
+git log --oneline -3</code></pre>
+      </section>
+      <section>
+        <h2>Practice Notes</h2>
+        <pre><code>The new subject is: fixup! &lt;original subject&gt;
+Git uses that subject later to place the commit under its target.
+The fixup commit is a normal commit until you rebase.</code></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -5,8 +5,8 @@ Generated tutorial content for phpkingdom.com.
 - Author: Subrahmanyam Poluru
 - Email: mail.polurus@gmail.com
 - Website: polurus.com
-- Sections: 51
-- Topics: 257
+- Sections: 52
+- Topics: 261
 - Files per topic: 25 examples, 25 exercises, 25 templates
 
 Examples are topic-aware (init, branch, merge, rebase, hooks, LFS, worktrees, gh, CI, and more).
@@ -31,6 +31,7 @@ python3 generate_git_extra.py
 Hand-written packs in sections 53–64. They sit beside the generated lessons and are not rewritten by the generators above.
 
 - **Patch staging** — hunk-level add, edit, restore, and reset in [`53-patch-staging`](53-patch-staging/index.html).
+- **Fixup and autosquash** — `commit --fixup` and `rebase --autosquash` in [`54-fixup-autosquash`](54-fixup-autosquash/index.html).
 
 ## Course practice packs
 

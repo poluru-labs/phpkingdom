@@ -1283,6 +1283,27 @@
           "label": "git reset --patch"
         }
       ]
+    },
+    {
+      "title": "Fixup and Autosquash",
+      "items": [
+        {
+          "href": "/tutorials/git/commit-fixup",
+          "label": "git commit --fixup"
+        },
+        {
+          "href": "/tutorials/git/commit-squash",
+          "label": "git commit --squash"
+        },
+        {
+          "href": "/tutorials/git/autosquash",
+          "label": "rebase --autosquash"
+        },
+        {
+          "href": "/tutorials/git/autosquash-config",
+          "label": "rebase.autoSquash"
+        }
+      ]
     }
   ]
 }
