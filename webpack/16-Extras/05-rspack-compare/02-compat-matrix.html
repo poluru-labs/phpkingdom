@@ -1,0 +1,42 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 16-Extras
+  example: 02-compat-matrix.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Compatibility Notes | phpkingdom.com</title>
+  <link rel="stylesheet" href="../course.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../index.html">Webpack Tutorials</a> · <a href="index.html">16-Extras</a></p>
+    <h1>Compatibility Notes</h1>
+    <p class="meta"><strong>Focus:</strong> loaders plugins · <strong>Scenario:</strong> audit before switch</p>
+    <div class="note">Keep a short audit list before swapping bundlers.</div>
+    <div class="card">
+      <h2>webpack.config.js</h2>
+      <pre><code>Usually fine:
+- css-loader / style-loader patterns
+- HtmlWebpackPlugin equivalents
+- splitChunks-style code splitting concepts
+
+Verify carefully:
+- custom loaders
+- uncommon plugins
+- Module Federation edge cases
+- thread-loader / legacy Babel setups</code></pre>
+    </div>
+    <p><a href="index.html">← All extras</a></p>
+    <footer><p>phpkingdom.com · Webpack extras</p></footer>
+  </div>
+</body>
+</html>

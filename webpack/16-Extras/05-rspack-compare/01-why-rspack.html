@@ -1,0 +1,40 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 16-Extras
+  example: 01-why-rspack.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Why Teams Try Rspack | phpkingdom.com</title>
+  <link rel="stylesheet" href="../course.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../index.html">Webpack Tutorials</a> · <a href="index.html">16-Extras</a></p>
+    <h1>Why Teams Try Rspack</h1>
+    <p class="meta"><strong>Focus:</strong> compatibility · <strong>Scenario:</strong> migrate gradually</p>
+    <div class="note">Rspack aims for Webpack-compatible config with a Rust core for speed.</div>
+    <div class="card">
+      <h2>webpack.config.js</h2>
+      <pre><code>// Many webpack.config.js files run with small changes:
+const path = require("path");
+
+module.exports = {
+  entry: "./src/index.js",
+  output: { path: path.resolve(__dirname, "dist"), clean: true },
+  // builtins / experiments differ — verify loaders/plugins
+};</code></pre>
+    </div>
+    <p><a href="index.html">← All extras</a></p>
+    <footer><p>phpkingdom.com · Webpack extras</p></footer>
+  </div>
+</body>
+</html>
