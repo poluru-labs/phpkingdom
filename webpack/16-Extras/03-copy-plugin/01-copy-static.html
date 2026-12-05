@@ -1,0 +1,44 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 16-Extras
+  example: 01-copy-static.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Copy Static Files | phpkingdom.com</title>
+  <link rel="stylesheet" href="../course.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../index.html">Webpack Tutorials</a> · <a href="index.html">16-Extras</a></p>
+    <h1>Copy Static Files</h1>
+    <p class="meta"><strong>Focus:</strong> CopyWebpackPlugin · <strong>Scenario:</strong> public assets</p>
+    <div class="note">Copy files that should not go through loaders (favicons, robots.txt, well-known).</div>
+    <div class="card">
+      <h2>webpack.config.js</h2>
+      <pre><code>const CopyWebpackPlugin = require("copy-webpack-plugin");
+
+module.exports = {
+  plugins: [
+    new CopyWebpackPlugin({
+      patterns: [
+        { from: "public/static", to: "static" },
+        { from: "public/robots.txt", to: "robots.txt" },
+      ],
+    }),
+  ],
+};</code></pre>
+    </div>
+    <p><a href="index.html">← All extras</a></p>
+    <footer><p>phpkingdom.com · Webpack extras</p></footer>
+  </div>
+</body>
+</html>

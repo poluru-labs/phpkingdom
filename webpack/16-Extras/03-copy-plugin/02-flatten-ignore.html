@@ -1,0 +1,41 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 16-Extras
+  example: 02-flatten-ignore.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Flatten and Ignore | phpkingdom.com</title>
+  <link rel="stylesheet" href="../course.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../index.html">Webpack Tutorials</a> · <a href="index.html">16-Extras</a></p>
+    <h1>Flatten and Ignore</h1>
+    <p class="meta"><strong>Focus:</strong> pattern options · <strong>Scenario:</strong> docs site</p>
+    <div class="note">Control output structure and skip junk files.</div>
+    <div class="card">
+      <h2>webpack.config.js</h2>
+      <pre><code>new CopyWebpackPlugin({
+  patterns: [
+    {
+      from: "content/assets/**/*",
+      to: "assets/[name][ext]",
+      globOptions: { ignore: ["**/.DS_Store", "**/Thumbs.db"] },
+    },
+  ],
+})</code></pre>
+    </div>
+    <p><a href="index.html">← All extras</a></p>
+    <footer><p>phpkingdom.com · Webpack extras</p></footer>
+  </div>
+</body>
+</html>
