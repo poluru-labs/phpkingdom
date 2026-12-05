@@ -155,6 +155,64 @@
           "label": "Popover"
         }
       ]
+    },
+    {
+      "title": "Modern Extras",
+      "items": [
+        {
+          "href": "/tutorials/html/search-element",
+          "label": "Search Element"
+        },
+        {
+          "href": "/tutorials/html/inert",
+          "label": "Inert Attribute"
+        },
+        {
+          "href": "/tutorials/html/popover-api",
+          "label": "Popover API"
+        },
+        {
+          "href": "/tutorials/html/loading-hints",
+          "label": "Loading Hints"
+        },
+        {
+          "href": "/tutorials/html/modern-forms",
+          "label": "Modern Form Attributes"
+        }
+      ]
+    },
+    {
+      "title": "Guides & Checklists",
+      "items": [
+        {
+          "href": "/tutorials/html/learning-path",
+          "label": "Learning Path"
+        },
+        {
+          "href": "/tutorials/html/cheatsheet",
+          "label": "Cheatsheet"
+        },
+        {
+          "href": "/tutorials/html/glossary",
+          "label": "Glossary"
+        },
+        {
+          "href": "/tutorials/html/markup-checklist",
+          "label": "Markup Checklist"
+        },
+        {
+          "href": "/tutorials/html/forms-checklist",
+          "label": "Forms Checklist"
+        },
+        {
+          "href": "/tutorials/html/seo-checklist",
+          "label": "SEO Checklist"
+        },
+        {
+          "href": "/tutorials/html/ship-checklist",
+          "label": "Ship Checklist"
+        }
+      ]
     }
   ]
 }

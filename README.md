@@ -88,7 +88,7 @@ Lesson pages keep markup in `.html` and move presentation/behavior to sibling fi
 | [Express.js](express/README.md) | 70 | 1,750 · [open](express/01-basics/03-setup/examples/) | 25 · [open](express/14-Exercises/index.html) | 25 · [open](express/15-Templates/index.html) |
 | [Git](git/README.md) | 301 | 6,373 · [open](git/01-git-basics/01-introduction/examples/) | 25 · [open](git/51-Exercises/index.html) | 25 · [open](git/52-Templates/index.html) |
 | [GraphQL with Node.js](graphql/README.md) | 234 | 5,850 · [open](graphql/01-graphql-basics/05-graphql-use-cases/examples/) | 25 · [open](graphql/47-Exercises/index.html) | 25 · [open](graphql/48-Templates/index.html) |
-| [HTML](html/README.md) | 30 | 307 · [open](html/01-Basics/01-introduction/01-what-is-html.html) | 25 · [open](html/09-Exercises/index.html) | 25 · [open](html/12-Page-Templates/index.html) |
+| [HTML](html/README.md) | 35 | 307 · [open](html/01-Basics/01-introduction/01-what-is-html.html) · [extras](html/13-Extras/index.html) | 25 · [open](html/09-Exercises/index.html) | 25 · [open](html/12-Page-Templates/index.html) |
 | [HTML5 APIs](html5-apis/README.md) | 60 | 300 · [open](html5-apis/01-Basics/01-introduction/01-what-are-html5-apis.html) | 100 · [open](html5-apis/13-Exercises/index.html) | 25 · [open](html5-apis/14-Templates/index.html) |
 | [JavaScript](javascript/README.md) | 59 | 1,069 · [open](javascript/01-Basics/01-introduction/01-what-is-javascript.html) | 100 · [open](javascript/13-Exercises/index.html) | 25 · [open](javascript/31-Templates/index.html) |
 | [Jest](jest/README.md) | 63 | 1,575 · [open](jest/01-basics/03-setup/examples/) | 25 · [open](jest/13-Exercises/index.html) | 25 · [open](jest/14-Templates/index.html) |
