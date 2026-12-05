@@ -1,0 +1,65 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: Web Accessibility Tutorials
+  example: CHEATSHEET.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <meta name="description" content="Commands and patterns for accessible HTML, keyboard, and ARIA.">
+  <title>Web Accessibility Cheatsheet | phpkingdom.com</title>
+  <link rel="stylesheet" href="course.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="index.html">Web Accessibility Tutorials</a></p>
+    <h1 id="main">Cheatsheet</h1>
+    <p class="meta">Quick reminders while building or reviewing pages.</p>
+    <div class="card">
+      <h2>HTML first</h2>
+      <pre><code>&lt;html lang="en"&gt;
+&lt;a class="skip" href="#main"&gt;Skip to main content&lt;/a&gt;
+&lt;main id="main"&gt;…&lt;/main&gt;
+&lt;label for="email"&gt;Email&lt;/label&gt;
+&lt;input id="email" type="email" autocomplete="email" required&gt;
+&lt;img src="chart.png" alt="Q3 revenue rose 12%"&gt;
+&lt;img src="divider.svg" alt=""&gt;</code></pre>
+    </div>
+    <div class="card">
+      <h2>Keyboard &amp; focus</h2>
+      <ul class="clean">
+        <li>Everything interactive is reachable with Tab / Shift+Tab</li>
+        <li>Never remove outlines without a visible <code>:focus-visible</code> replacement</li>
+        <li>Avoid positive <code>tabindex</code>; use <code>0</code> or <code>-1</code> only</li>
+        <li>Return focus when closing dialogs</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>ARIA (sparingly)</h2>
+      <pre><code>button[aria-expanded="false"]
+div[role="status"][aria-live="polite"]
+nav[aria-label="Account"]
+a[aria-current="page"]</code></pre>
+      <p class="meta">First rule: do not use ARIA if a native element already does the job.</p>
+    </div>
+    <div class="card">
+      <h2>Contrast &amp; motion</h2>
+      <ul class="clean">
+        <li>Text ≥ 4.5:1 (AA); large text ≥ 3:1; UI components ≥ 3:1</li>
+        <li>Honor <code>prefers-reduced-motion</code></li>
+        <li>Do not convey meaning with color alone</li>
+      </ul>
+    </div>
+    <footer><p>phpkingdom.com · Cheatsheet</p></footer>
+
+  </div>
+</body>
+</html>
