@@ -11,112 +11,123 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>10-Misc-Examples | phpkingdom.com</title>
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>10-Misc-Examples | Web Accessibility | phpkingdom.com</title>
+  <link rel="stylesheet" href="../course.css">
 </head>
 <body>
-  <h1>10-Misc-Examples — 100 Accessibility Patterns (No CSS)</h1>
-  <p><a href="../index.html">← Web Accessibility Tutorials</a></p>
-  <ol>
-    <li><a href="001-lang-attribute.html">Lang Attribute</a></li>
-    <li><a href="002-page-title.html">Page Title</a></li>
-    <li><a href="003-h1-page-heading.html">H1 Page Heading</a></li>
-    <li><a href="004-heading-order.html">Heading Order</a></li>
-    <li><a href="005-skip-link.html">Skip Link</a></li>
-    <li><a href="006-main-landmark.html">Main Landmark</a></li>
-    <li><a href="007-nav-landmark.html">Nav Landmark</a></li>
-    <li><a href="008-header-footer.html">Header Footer</a></li>
-    <li><a href="009-aside-complementary.html">Aside Complementary</a></li>
-    <li><a href="010-article-region.html">Article Region</a></li>
-    <li><a href="011-explicit-label.html">Explicit Label</a></li>
-    <li><a href="012-fieldset-legend.html">Fieldset Legend</a></li>
-    <li><a href="013-button-element.html">Button Element</a></li>
-    <li><a href="014-link-purpose.html">Link Purpose</a></li>
-    <li><a href="015-alt-informative.html">Alt Informative</a></li>
-    <li><a href="016-alt-decorative-empty.html">Alt Decorative Empty</a></li>
-    <li><a href="017-table-caption.html">Table Caption</a></li>
-    <li><a href="018-th-scope-col.html">Th Scope Col</a></li>
-    <li><a href="019-th-scope-row.html">Th Scope Row</a></li>
-    <li><a href="020-table-headers-id.html">Table Headers Id</a></li>
-    <li><a href="021-ol-ordered-steps.html">Ol Ordered Steps</a></li>
-    <li><a href="022-ul-nav-list.html">Ul Nav List</a></li>
-    <li><a href="023-dl-definition.html">Dl Definition</a></li>
-    <li><a href="024-abbr-title.html">Abbr Title</a></li>
-    <li><a href="025-blockquote-cite.html">Blockquote Cite</a></li>
-    <li><a href="026-figure-figcaption.html">Figure Figcaption</a></li>
-    <li><a href="027-time-datetime.html">Time Datetime</a></li>
-    <li><a href="028-href-meaningful.html">Href Meaningful</a></li>
-    <li><a href="029-target-blank-note.html">Target Blank Note</a></li>
-    <li><a href="030-download-link-text.html">Download Link Text</a></li>
-    <li><a href="031-form-label-for.html">Form Label For</a></li>
-    <li><a href="032-required-field.html">Required Field</a></li>
-    <li><a href="033-error-message-text.html">Error Message Text</a></li>
-    <li><a href="034-aria-describedby-hint.html">Aria Describedby Hint</a></li>
-    <li><a href="035-aria-invalid.html">Aria Invalid</a></li>
-    <li><a href="036-aria-live-polite.html">Aria Live Polite</a></li>
-    <li><a href="037-role-alert.html">Role Alert</a></li>
-    <li><a href="038-role-status.html">Role Status</a></li>
-    <li><a href="039-aria-expanded.html">Aria Expanded</a></li>
-    <li><a href="040-aria-current-page.html">Aria Current Page</a></li>
-    <li><a href="041-aria-label-icon-btn.html">Aria Label Icon Btn</a></li>
-    <li><a href="042-aria-labelledby-heading.html">Aria Labelledby Heading</a></li>
-    <li><a href="043-focus-visible-outline.html">Focus Visible Outline</a></li>
-    <li><a href="044-no-outline-none.html">No Outline None</a></li>
-    <li><a href="045-tabindex-zero.html">Tabindex Zero</a></li>
-    <li><a href="046-tabindex-minus-one.html">Tabindex Minus One</a></li>
-    <li><a href="047-keyboard-submit.html">Keyboard Submit</a></li>
-    <li><a href="048-logical-tab-order.html">Logical Tab Order</a></li>
-    <li><a href="049-no-positive-tabindex.html">No Positive Tabindex</a></li>
-    <li><a href="050-disabled-control.html">Disabled Control</a></li>
-    <li><a href="051-readonly-field.html">Readonly Field</a></li>
-    <li><a href="052-select-label.html">Select Label</a></li>
-    <li><a href="053-textarea-label.html">Textarea Label</a></li>
-    <li><a href="054-checkbox-group.html">Checkbox Group</a></li>
-    <li><a href="055-radio-group.html">Radio Group</a></li>
-    <li><a href="056-search-role.html">Search Role</a></li>
-    <li><a href="057-banner-role-note.html">Banner Role Note</a></li>
-    <li><a href="058-contentinfo-footer.html">Contentinfo Footer</a></li>
-    <li><a href="059-complementary-aside.html">Complementary Aside</a></li>
-    <li><a href="060-document-title-unique.html">Document Title Unique</a></li>
-    <li><a href="061-link-skip-duplicate.html">Link Skip Duplicate</a></li>
-    <li><a href="062-image-text-redundant.html">Image Text Redundant</a></li>
-    <li><a href="063-contrast-note.html">Contrast Note</a></li>
-    <li><a href="064-text-resize-note.html">Text Resize Note</a></li>
-    <li><a href="065-motion-reduce-note.html">Motion Reduce Note</a></li>
-    <li><a href="066-touch-target-size.html">Touch Target Size</a></li>
-    <li><a href="067-reflow-320.html">Reflow 320</a></li>
-    <li><a href="068-zoom-200-note.html">Zoom 200 Note</a></li>
-    <li><a href="069-no-autoplay-audio.html">No Autoplay Audio</a></li>
-    <li><a href="070-video-controls.html">Video Controls</a></li>
-    <li><a href="071-track-captions-note.html">Track Captions Note</a></li>
-    <li><a href="072-transcript-link.html">Transcript Link</a></li>
-    <li><a href="073-audio-controls.html">Audio Controls</a></li>
-    <li><a href="074-pdf-link-type.html">Pdf Link Type</a></li>
-    <li><a href="075-email-link.html">Email Link</a></li>
-    <li><a href="076-phone-link.html">Phone Link</a></li>
-    <li><a href="077-breadcrumb-nav.html">Breadcrumb Nav</a></li>
-    <li><a href="078-pagination-nav.html">Pagination Nav</a></li>
-    <li><a href="079-site-search-form.html">Site Search Form</a></li>
-    <li><a href="080-error-summary-list.html">Error Summary List</a></li>
-    <li><a href="081-inline-error-id.html">Inline Error Id</a></li>
-    <li><a href="082-group-label-legend.html">Group Label Legend</a></li>
-    <li><a href="083-hint-before-field.html">Hint Before Field</a></li>
-    <li><a href="084-placeholder-not-label.html">Placeholder Not Label</a></li>
-    <li><a href="085-autocomplete-name.html">Autocomplete Name</a></li>
-    <li><a href="086-table-simple.html">Table Simple</a></li>
-    <li><a href="087-no-layout-table.html">No Layout Table</a></li>
-    <li><a href="088-list-in-nav.html">List In Nav</a></li>
-    <li><a href="089-heading-not-bold.html">Heading Not Bold</a></li>
-    <li><a href="090-language-part.html">Language Part</a></li>
-    <li><a href="091-page-region-label.html">Page Region Label</a></li>
-    <li><a href="092-dialog-title.html">Dialog Title</a></li>
-    <li><a href="093-modal-aria-modal.html">Modal Aria Modal</a></li>
-    <li><a href="094-menu-button-aria.html">Menu Button Aria</a></li>
-    <li><a href="095-tab-aria-selected.html">Tab Aria Selected</a></li>
-    <li><a href="096-landmark-one-main.html">Landmark One Main</a></li>
-    <li><a href="097-duplicate-id-avoid.html">Duplicate Id Avoid</a></li>
-    <li><a href="098-title-attribute-not-enough.html">Title Attribute Not Enough</a></li>
-    <li><a href="099-visible-focus.html">Visible Focus</a></li>
-    <li><a href="100-accessibility-checklist.html">Accessibility Checklist</a></li>
-  </ol>
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../index.html">Web Accessibility Tutorials</a></p>
+    <h1 id="main">10-Misc-Examples</h1>
+    <p class="meta">100 standalone accessibility demos.</p>
+    <div class="card">
+      <ul class="clean">
+      <li><a href="001-lang-attribute.html">001-lang-attribute.html</a> <span class="meta">— 001 lang attribute</span></li>
+      <li><a href="002-page-title.html">002-page-title.html</a> <span class="meta">— 002 page title</span></li>
+      <li><a href="003-h1-page-heading.html">003-h1-page-heading.html</a> <span class="meta">— 003 h1 page heading</span></li>
+      <li><a href="004-heading-order.html">004-heading-order.html</a> <span class="meta">— 004 heading order</span></li>
+      <li><a href="005-skip-link.html">005-skip-link.html</a> <span class="meta">— 005 skip link</span></li>
+      <li><a href="006-main-landmark.html">006-main-landmark.html</a> <span class="meta">— 006 main landmark</span></li>
+      <li><a href="007-nav-landmark.html">007-nav-landmark.html</a> <span class="meta">— 007 nav landmark</span></li>
+      <li><a href="008-header-footer.html">008-header-footer.html</a> <span class="meta">— 008 header footer</span></li>
+      <li><a href="009-aside-complementary.html">009-aside-complementary.html</a> <span class="meta">— 009 aside complementary</span></li>
+      <li><a href="010-article-region.html">010-article-region.html</a> <span class="meta">— 010 article region</span></li>
+      <li><a href="011-explicit-label.html">011-explicit-label.html</a> <span class="meta">— 011 explicit label</span></li>
+      <li><a href="012-fieldset-legend.html">012-fieldset-legend.html</a> <span class="meta">— 012 fieldset legend</span></li>
+      <li><a href="013-button-element.html">013-button-element.html</a> <span class="meta">— 013 button element</span></li>
+      <li><a href="014-link-purpose.html">014-link-purpose.html</a> <span class="meta">— 014 link purpose</span></li>
+      <li><a href="015-alt-informative.html">015-alt-informative.html</a> <span class="meta">— 015 alt informative</span></li>
+      <li><a href="016-alt-decorative-empty.html">016-alt-decorative-empty.html</a> <span class="meta">— 016 alt decorative empty</span></li>
+      <li><a href="017-table-caption.html">017-table-caption.html</a> <span class="meta">— 017 table caption</span></li>
+      <li><a href="018-th-scope-col.html">018-th-scope-col.html</a> <span class="meta">— 018 th scope col</span></li>
+      <li><a href="019-th-scope-row.html">019-th-scope-row.html</a> <span class="meta">— 019 th scope row</span></li>
+      <li><a href="020-table-headers-id.html">020-table-headers-id.html</a> <span class="meta">— 020 table headers id</span></li>
+      <li><a href="021-ol-ordered-steps.html">021-ol-ordered-steps.html</a> <span class="meta">— 021 ol ordered steps</span></li>
+      <li><a href="022-ul-nav-list.html">022-ul-nav-list.html</a> <span class="meta">— 022 ul nav list</span></li>
+      <li><a href="023-dl-definition.html">023-dl-definition.html</a> <span class="meta">— 023 dl definition</span></li>
+      <li><a href="024-abbr-title.html">024-abbr-title.html</a> <span class="meta">— 024 abbr title</span></li>
+      <li><a href="025-blockquote-cite.html">025-blockquote-cite.html</a> <span class="meta">— 025 blockquote cite</span></li>
+      <li><a href="026-figure-figcaption.html">026-figure-figcaption.html</a> <span class="meta">— 026 figure figcaption</span></li>
+      <li><a href="027-time-datetime.html">027-time-datetime.html</a> <span class="meta">— 027 time datetime</span></li>
+      <li><a href="028-href-meaningful.html">028-href-meaningful.html</a> <span class="meta">— 028 href meaningful</span></li>
+      <li><a href="029-target-blank-note.html">029-target-blank-note.html</a> <span class="meta">— 029 target blank note</span></li>
+      <li><a href="030-download-link-text.html">030-download-link-text.html</a> <span class="meta">— 030 download link text</span></li>
+      <li><a href="031-form-label-for.html">031-form-label-for.html</a> <span class="meta">— 031 form label for</span></li>
+      <li><a href="032-required-field.html">032-required-field.html</a> <span class="meta">— 032 required field</span></li>
+      <li><a href="033-error-message-text.html">033-error-message-text.html</a> <span class="meta">— 033 error message text</span></li>
+      <li><a href="034-aria-describedby-hint.html">034-aria-describedby-hint.html</a> <span class="meta">— 034 aria describedby hint</span></li>
+      <li><a href="035-aria-invalid.html">035-aria-invalid.html</a> <span class="meta">— 035 aria invalid</span></li>
+      <li><a href="036-aria-live-polite.html">036-aria-live-polite.html</a> <span class="meta">— 036 aria live polite</span></li>
+      <li><a href="037-role-alert.html">037-role-alert.html</a> <span class="meta">— 037 role alert</span></li>
+      <li><a href="038-role-status.html">038-role-status.html</a> <span class="meta">— 038 role status</span></li>
+      <li><a href="039-aria-expanded.html">039-aria-expanded.html</a> <span class="meta">— 039 aria expanded</span></li>
+      <li><a href="040-aria-current-page.html">040-aria-current-page.html</a> <span class="meta">— 040 aria current page</span></li>
+      <li><a href="041-aria-label-icon-btn.html">041-aria-label-icon-btn.html</a> <span class="meta">— 041 aria label icon btn</span></li>
+      <li><a href="042-aria-labelledby-heading.html">042-aria-labelledby-heading.html</a> <span class="meta">— 042 aria labelledby heading</span></li>
+      <li><a href="043-focus-visible-outline.html">043-focus-visible-outline.html</a> <span class="meta">— 043 focus visible outline</span></li>
+      <li><a href="044-no-outline-none.html">044-no-outline-none.html</a> <span class="meta">— 044 no outline none</span></li>
+      <li><a href="045-tabindex-zero.html">045-tabindex-zero.html</a> <span class="meta">— 045 tabindex zero</span></li>
+      <li><a href="046-tabindex-minus-one.html">046-tabindex-minus-one.html</a> <span class="meta">— 046 tabindex minus one</span></li>
+      <li><a href="047-keyboard-submit.html">047-keyboard-submit.html</a> <span class="meta">— 047 keyboard submit</span></li>
+      <li><a href="048-logical-tab-order.html">048-logical-tab-order.html</a> <span class="meta">— 048 logical tab order</span></li>
+      <li><a href="049-no-positive-tabindex.html">049-no-positive-tabindex.html</a> <span class="meta">— 049 no positive tabindex</span></li>
+      <li><a href="050-disabled-control.html">050-disabled-control.html</a> <span class="meta">— 050 disabled control</span></li>
+      <li><a href="051-readonly-field.html">051-readonly-field.html</a> <span class="meta">— 051 readonly field</span></li>
+      <li><a href="052-select-label.html">052-select-label.html</a> <span class="meta">— 052 select label</span></li>
+      <li><a href="053-textarea-label.html">053-textarea-label.html</a> <span class="meta">— 053 textarea label</span></li>
+      <li><a href="054-checkbox-group.html">054-checkbox-group.html</a> <span class="meta">— 054 checkbox group</span></li>
+      <li><a href="055-radio-group.html">055-radio-group.html</a> <span class="meta">— 055 radio group</span></li>
+      <li><a href="056-search-role.html">056-search-role.html</a> <span class="meta">— 056 search role</span></li>
+      <li><a href="057-banner-role-note.html">057-banner-role-note.html</a> <span class="meta">— 057 banner role note</span></li>
+      <li><a href="058-contentinfo-footer.html">058-contentinfo-footer.html</a> <span class="meta">— 058 contentinfo footer</span></li>
+      <li><a href="059-complementary-aside.html">059-complementary-aside.html</a> <span class="meta">— 059 complementary aside</span></li>
+      <li><a href="060-document-title-unique.html">060-document-title-unique.html</a> <span class="meta">— 060 document title unique</span></li>
+      <li><a href="061-link-skip-duplicate.html">061-link-skip-duplicate.html</a> <span class="meta">— 061 link skip duplicate</span></li>
+      <li><a href="062-image-text-redundant.html">062-image-text-redundant.html</a> <span class="meta">— 062 image text redundant</span></li>
+      <li><a href="063-contrast-note.html">063-contrast-note.html</a> <span class="meta">— 063 contrast note</span></li>
+      <li><a href="064-text-resize-note.html">064-text-resize-note.html</a> <span class="meta">— 064 text resize note</span></li>
+      <li><a href="065-motion-reduce-note.html">065-motion-reduce-note.html</a> <span class="meta">— 065 motion reduce note</span></li>
+      <li><a href="066-touch-target-size.html">066-touch-target-size.html</a> <span class="meta">— 066 touch target size</span></li>
+      <li><a href="067-reflow-320.html">067-reflow-320.html</a> <span class="meta">— 067 reflow 320</span></li>
+      <li><a href="068-zoom-200-note.html">068-zoom-200-note.html</a> <span class="meta">— 068 zoom 200 note</span></li>
+      <li><a href="069-no-autoplay-audio.html">069-no-autoplay-audio.html</a> <span class="meta">— 069 no autoplay audio</span></li>
+      <li><a href="070-video-controls.html">070-video-controls.html</a> <span class="meta">— 070 video controls</span></li>
+      <li><a href="071-track-captions-note.html">071-track-captions-note.html</a> <span class="meta">— 071 track captions note</span></li>
+      <li><a href="072-transcript-link.html">072-transcript-link.html</a> <span class="meta">— 072 transcript link</span></li>
+      <li><a href="073-audio-controls.html">073-audio-controls.html</a> <span class="meta">— 073 audio controls</span></li>
+      <li><a href="074-pdf-link-type.html">074-pdf-link-type.html</a> <span class="meta">— 074 pdf link type</span></li>
+      <li><a href="075-email-link.html">075-email-link.html</a> <span class="meta">— 075 email link</span></li>
+      <li><a href="076-phone-link.html">076-phone-link.html</a> <span class="meta">— 076 phone link</span></li>
+      <li><a href="077-breadcrumb-nav.html">077-breadcrumb-nav.html</a> <span class="meta">— 077 breadcrumb nav</span></li>
+      <li><a href="078-pagination-nav.html">078-pagination-nav.html</a> <span class="meta">— 078 pagination nav</span></li>
+      <li><a href="079-site-search-form.html">079-site-search-form.html</a> <span class="meta">— 079 site search form</span></li>
+      <li><a href="080-error-summary-list.html">080-error-summary-list.html</a> <span class="meta">— 080 error summary list</span></li>
+      <li><a href="081-inline-error-id.html">081-inline-error-id.html</a> <span class="meta">— 081 inline error id</span></li>
+      <li><a href="082-group-label-legend.html">082-group-label-legend.html</a> <span class="meta">— 082 group label legend</span></li>
+      <li><a href="083-hint-before-field.html">083-hint-before-field.html</a> <span class="meta">— 083 hint before field</span></li>
+      <li><a href="084-placeholder-not-label.html">084-placeholder-not-label.html</a> <span class="meta">— 084 placeholder not label</span></li>
+      <li><a href="085-autocomplete-name.html">085-autocomplete-name.html</a> <span class="meta">— 085 autocomplete name</span></li>
+      <li><a href="086-table-simple.html">086-table-simple.html</a> <span class="meta">— 086 table simple</span></li>
+      <li><a href="087-no-layout-table.html">087-no-layout-table.html</a> <span class="meta">— 087 no layout table</span></li>
+      <li><a href="088-list-in-nav.html">088-list-in-nav.html</a> <span class="meta">— 088 list in nav</span></li>
+      <li><a href="089-heading-not-bold.html">089-heading-not-bold.html</a> <span class="meta">— 089 heading not bold</span></li>
+      <li><a href="090-language-part.html">090-language-part.html</a> <span class="meta">— 090 language part</span></li>
+      <li><a href="091-page-region-label.html">091-page-region-label.html</a> <span class="meta">— 091 page region label</span></li>
+      <li><a href="092-dialog-title.html">092-dialog-title.html</a> <span class="meta">— 092 dialog title</span></li>
+      <li><a href="093-modal-aria-modal.html">093-modal-aria-modal.html</a> <span class="meta">— 093 modal aria modal</span></li>
+      <li><a href="094-menu-button-aria.html">094-menu-button-aria.html</a> <span class="meta">— 094 menu button aria</span></li>
+      <li><a href="095-tab-aria-selected.html">095-tab-aria-selected.html</a> <span class="meta">— 095 tab aria selected</span></li>
+      <li><a href="096-landmark-one-main.html">096-landmark-one-main.html</a> <span class="meta">— 096 landmark one main</span></li>
+      <li><a href="097-duplicate-id-avoid.html">097-duplicate-id-avoid.html</a> <span class="meta">— 097 duplicate id avoid</span></li>
+      <li><a href="098-title-attribute-not-enough.html">098-title-attribute-not-enough.html</a> <span class="meta">— 098 title attribute not enough</span></li>
+      <li><a href="099-visible-focus.html">099-visible-focus.html</a> <span class="meta">— 099 visible focus</span></li>
+      <li><a href="100-accessibility-checklist.html">100-accessibility-checklist.html</a> <span class="meta">— 100 accessibility checklist</span></li>
+      </ul>
+    </div>
+    <footer><p>phpkingdom.com · Misc examples</p></footer>
+
+  </div>
 </body>
 </html>
