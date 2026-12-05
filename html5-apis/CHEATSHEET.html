@@ -1,0 +1,60 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: HTML5 APIs Tutorials
+  example: CHEATSHEET.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <meta name="description" content="Common HTML5 API patterns for storage, fetch, and observers.">
+  <title>HTML5 APIs Cheatsheet | phpkingdom.com</title>
+  <link rel="stylesheet" href="course.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="index.html">HTML5 APIs Tutorials</a></p>
+    <h1 id="main">Cheatsheet</h1>
+    <p class="meta">Snippets you will reuse while exploring browser APIs.</p>
+    <div class="card">
+      <h2>Feature detect</h2>
+      <pre><code>const can = {
+  storage: (() => { try { localStorage.setItem('t','1'); localStorage.removeItem('t'); return true; } catch { return false; } })(),
+  geo: 'geolocation' in navigator,
+  worker: typeof Worker !== 'undefined',
+};</code></pre>
+    </div>
+    <div class="card">
+      <h2>Storage &amp; URL</h2>
+      <pre><code>localStorage.setItem('theme', 'dark');
+const q = new URLSearchParams(location.search).get('q');
+history.pushState({ page: 2 }, '', '?page=2');</code></pre>
+    </div>
+    <div class="card">
+      <h2>Fetch &amp; abort</h2>
+      <pre><code>const ctrl = new AbortController();
+const res = await fetch('/api/items', { signal: ctrl.signal });
+const data = await res.json();
+// ctrl.abort();</code></pre>
+    </div>
+    <div class="card">
+      <h2>Observers</h2>
+      <ul class="clean">
+        <li><code>IntersectionObserver</code> — lazy reveal / infinite scroll</li>
+        <li><code>ResizeObserver</code> — element box changes</li>
+        <li><code>MutationObserver</code> — DOM mutations</li>
+        <li><code>performance.mark</code> / <code>measure</code> — User Timing</li>
+      </ul>
+    </div>
+    <footer><p>phpkingdom.com · Cheatsheet</p></footer>
+
+  </div>
+</body>
+</html>
