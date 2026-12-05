@@ -1,0 +1,41 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: Webpack Tutorials
+  example: GLOSSARY.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Webpack Glossary | phpkingdom.com</title>
+  <link rel="stylesheet" href="course.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="index.html">Webpack Tutorials</a></p>
+    <h1>Glossary</h1>
+    <p class="meta">Short definitions for terms used throughout the course.</p>
+
+    <div class="card"><h3>Entry</h3><p>The module Webpack starts from when building the dependency graph.</p></div>
+    <div class="card"><h3>Output</h3><p>Where bundled files are written (<code>path</code>, <code>filename</code>, <code>publicPath</code>).</p></div>
+    <div class="card"><h3>Loader</h3><p>Transforms a non-JS file (or JS dialect) into a module Webpack understands.</p></div>
+    <div class="card"><h3>Plugin</h3><p>Hooks into the compiler lifecycle for wider tasks (HTML emit, define constants, extract CSS).</p></div>
+    <div class="card"><h3>Mode</h3><p><code>development</code>, <code>production</code>, or <code>none</code> — toggles built-in optimizations.</p></div>
+    <div class="card"><h3>Chunk</h3><p>A produced bundle piece — entry chunk, async chunk, or runtime chunk.</p></div>
+    <div class="card"><h3>Asset module</h3><p>Webpack 5 built-in handling for images/fonts via <code>type: "asset"</code> (and variants).</p></div>
+    <div class="card"><h3>HMR</h3><p>Hot Module Replacement — update modules in the browser without a full reload.</p></div>
+    <div class="card"><h3>Tree shaking</h3><p>Removing unused ESM exports during production minification.</p></div>
+    <div class="card"><h3>contenthash</h3><p>Hash of file contents used in filenames for long-term caching.</p></div>
+    <div class="card"><h3>Module Federation</h3><p>Runtime sharing of modules across separately built applications.</p></div>
+    <div class="card"><h3>Source map</h3><p>Mapping from bundled code back to original sources for debugging.</p></div>
+
+    <footer><p>phpkingdom.com · Webpack course</p></footer>
+  </div>
+</body>
+</html>
