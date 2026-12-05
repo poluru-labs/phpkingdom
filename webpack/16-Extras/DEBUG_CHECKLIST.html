@@ -1,0 +1,66 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 16-Extras
+  example: DEBUG_CHECKLIST.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Debug Checklist | Webpack | phpkingdom.com</title>
+  <link rel="stylesheet" href="../course.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../index.html">Webpack Tutorials</a> · <a href="index.html">16-Extras</a></p>
+    <h1>Debug checklist</h1>
+    <p class="meta">Fast triage when the build or HMR misbehaves.</p>
+
+    <div class="card">
+      <h2>Module parse failed</h2>
+      <ul class="clean">
+        <li>Missing loader for that extension?</li>
+        <li>Loader order wrong (right-to-left)?</li>
+        <li>File accidentally matched by the wrong rule?</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Cannot find module</h2>
+      <ul class="clean">
+        <li>Check <code>resolve.extensions</code> and aliases</li>
+        <li>Case-sensitive paths on CI vs macOS</li>
+        <li>Package exports field blocking deep imports</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>HMR not updating</h2>
+      <ul class="clean">
+        <li>Dev server <code>hot: true</code>?</li>
+        <li>Accepted module boundaries in framework tooling?</li>
+        <li>Full reload caused by HTML plugin / runtime errors?</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Slow builds</h2>
+      <ul class="clean">
+        <li>Enable <code>cache.type = "filesystem"</code></li>
+        <li>Narrow <code>include</code>/<code>exclude</code> on heavy loaders</li>
+        <li>Consider SWC for transpile-heavy apps</li>
+        <li>Inspect with Bundle Analyzer / Stats</li>
+      </ul>
+    </div>
+
+    <div class="note">Also see <a href="../13-troubleshooting/index.html">13-troubleshooting</a> for deeper examples.</div>
+    <footer><p>phpkingdom.com · Webpack extras</p></footer>
+  </div>
+</body>
+</html>
