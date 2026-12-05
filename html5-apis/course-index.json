@@ -295,6 +295,64 @@
           "label": "Abort Controller"
         }
       ]
+    },
+    {
+      "title": "Modern Extras",
+      "items": [
+        {
+          "href": "/tutorials/html5-apis/cookie-store",
+          "label": "Cookie Store API"
+        },
+        {
+          "href": "/tutorials/html5-apis/web-locks",
+          "label": "Web Locks API"
+        },
+        {
+          "href": "/tutorials/html5-apis/compression-streams",
+          "label": "Compression Streams"
+        },
+        {
+          "href": "/tutorials/html5-apis/screen-wake-lock",
+          "label": "Screen Wake Lock"
+        },
+        {
+          "href": "/tutorials/html5-apis/scheduler-yield",
+          "label": "Scheduler & Yielding"
+        }
+      ]
+    },
+    {
+      "title": "Guides & Checklists",
+      "items": [
+        {
+          "href": "/tutorials/html5-apis/learning-path",
+          "label": "Learning Path"
+        },
+        {
+          "href": "/tutorials/html5-apis/cheatsheet",
+          "label": "Cheatsheet"
+        },
+        {
+          "href": "/tutorials/html5-apis/glossary",
+          "label": "Glossary"
+        },
+        {
+          "href": "/tutorials/html5-apis/capability-checklist",
+          "label": "Capability Checklist"
+        },
+        {
+          "href": "/tutorials/html5-apis/permissions-checklist",
+          "label": "Permissions Checklist"
+        },
+        {
+          "href": "/tutorials/html5-apis/offline-checklist",
+          "label": "Offline Checklist"
+        },
+        {
+          "href": "/tutorials/html5-apis/ship-checklist",
+          "label": "Ship Checklist"
+        }
+      ]
     }
   ]
 }
