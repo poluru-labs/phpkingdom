@@ -1,0 +1,42 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 16-Extras
+  example: 03-pwa-checklist.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>PWA Checklist | phpkingdom.com</title>
+  <link rel="stylesheet" href="../course.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../index.html">Webpack Tutorials</a> · <a href="index.html">16-Extras</a></p>
+    <h1>PWA Checklist</h1>
+    <p class="meta"><strong>Focus:</strong> manifest + https · <strong>Scenario:</strong> installable app</p>
+    <div class="note">Webpack emits the worker; you still need a web app manifest and HTTPS hosting.</div>
+    <div class="card">
+      <h2>webpack.config.js</h2>
+      <pre><code>// public/manifest.webmanifest
+{
+  "name": "PHPKINGDOM App",
+  "short_name": "PK",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#075985",
+  "icons": [{ "src": "/static/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+}</code></pre>
+    </div>
+    <p><a href="index.html">← All extras</a></p>
+    <footer><p>phpkingdom.com · Webpack extras</p></footer>
+  </div>
+</body>
+</html>

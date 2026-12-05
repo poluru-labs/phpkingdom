@@ -1,0 +1,49 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 16-Extras
+  example: 01-generate-sw.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Generate Service Worker | phpkingdom.com</title>
+  <link rel="stylesheet" href="../course.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../index.html">Webpack Tutorials</a> · <a href="index.html">16-Extras</a></p>
+    <h1>Generate Service Worker</h1>
+    <p class="meta"><strong>Focus:</strong> WorkboxWebpackPlugin · <strong>Scenario:</strong> offline shell</p>
+    <div class="note">Emit a service worker that precaches Webpack assets.</div>
+    <div class="card">
+      <h2>webpack.config.js</h2>
+      <pre><code>const { GenerateSW } = require("workbox-webpack-plugin");
+
+module.exports = {
+  plugins: [
+    new GenerateSW({
+      clientsClaim: true,
+      skipWaiting: true,
+      runtimeCaching: [
+        {
+          urlPattern: ({ request }) =&gt; request.destination === "image",
+          handler: "CacheFirst",
+          options: { cacheName: "images" },
+        },
+      ],
+    }),
+  ],
+};</code></pre>
+    </div>
+    <p><a href="index.html">← All extras</a></p>
+    <footer><p>phpkingdom.com · Webpack extras</p></footer>
+  </div>
+</body>
+</html>
