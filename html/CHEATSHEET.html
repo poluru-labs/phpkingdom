@@ -1,0 +1,65 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: HTML Tutorials
+  example: CHEATSHEET.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <meta name="description" content="Common HTML document, form, table, and media patterns.">
+  <title>HTML Cheatsheet | phpkingdom.com</title>
+  <link rel="stylesheet" href="course.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="index.html">HTML Tutorials</a></p>
+    <h1 id="main">Cheatsheet</h1>
+    <p class="meta">Markup scraps you will reuse constantly.</p>
+    <div class="card">
+      <h2>Skeleton</h2>
+      <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Page title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;…&lt;/header&gt;
+  &lt;main&gt;…&lt;/main&gt;
+  &lt;footer&gt;…&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+    </div>
+    <div class="card">
+      <h2>Common elements</h2>
+      <pre><code>&lt;a href="/about"&gt;About&lt;/a&gt;
+&lt;img src="photo.jpg" alt="Team at the workshop" width="800" height="450"&gt;
+&lt;figure&gt;
+  &lt;img src="chart.png" alt="Sales rose 12% in Q3"&gt;
+  &lt;figcaption&gt;Q3 sales&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;label for="email"&gt;Email&lt;/label&gt;
+&lt;input id="email" name="email" type="email" autocomplete="email" required&gt;</code></pre>
+    </div>
+    <div class="card">
+      <h2>Tables &amp; media</h2>
+      <ul class="clean">
+        <li>Use <code>th scope="col|row"</code> and a <code>caption</code></li>
+        <li>Prefer <code>picture</code> / <code>srcset</code> for responsive images</li>
+        <li>Always include media <code>controls</code> for user-played audio/video</li>
+      </ul>
+    </div>
+    <footer><p>phpkingdom.com · Cheatsheet</p></footer>
+
+  </div>
+</body>
+</html>
