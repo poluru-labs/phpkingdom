@@ -1,0 +1,34 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: Screen Wake Lock
+  example: 01-wake-lock-request.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>navigator.wakeLock.request | HTML5 APIs | phpkingdom.com</title>
+  <link rel="stylesheet" href="../../course.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../../index.html">HTML5 APIs Tutorials</a> · <a href="../index.html">15-Extras</a> · Screen Wake Lock</p>
+    <h1 id="main">navigator.wakeLock.request</h1>
+    <div class="card">
+<p>Keep the screen awake during cooking timers, presentations, or navigation.</p><pre><code>let sentinel;
+async function stayAwake() {
+  sentinel = await navigator.wakeLock.request('screen');
+}</code></pre>
+    </div>
+    <footer><p>phpkingdom.com · Screen Wake Lock</p></footer>
+
+  </div>
+</body>
+</html>

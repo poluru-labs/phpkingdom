@@ -1,0 +1,33 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: Compression Streams
+  example: 01-compression-stream.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>CompressionStream | HTML5 APIs | phpkingdom.com</title>
+  <link rel="stylesheet" href="../../course.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../../index.html">HTML5 APIs Tutorials</a> · <a href="../index.html">15-Extras</a> · Compression Streams</p>
+    <h1 id="main">CompressionStream</h1>
+    <div class="card">
+<p>Compress a Blob or stream with the Compression Streams API.</p><pre><code>const cs = new CompressionStream('gzip');
+const stream = blob.stream().pipeThrough(cs);
+const compressed = await new Response(stream).blob();</code></pre>
+    </div>
+    <footer><p>phpkingdom.com · Compression Streams</p></footer>
+
+  </div>
+</body>
+</html>

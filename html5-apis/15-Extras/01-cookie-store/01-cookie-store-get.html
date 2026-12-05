@@ -1,0 +1,34 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: Cookie Store API
+  example: 01-cookie-store-get.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>cookieStore.get | HTML5 APIs | phpkingdom.com</title>
+  <link rel="stylesheet" href="../../course.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../../index.html">HTML5 APIs Tutorials</a> · <a href="../index.html">15-Extras</a> · Cookie Store API</p>
+    <h1 id="main">cookieStore.get</h1>
+    <div class="card">
+<p>The Cookie Store API offers promise-based cookie access in supporting browsers.</p><pre><code>if ('cookieStore' in window) {
+  const c = await cookieStore.get('session');
+  console.log(c?.value);
+}</code></pre>
+    </div>
+    <footer><p>phpkingdom.com · Cookie Store API</p></footer>
+
+  </div>
+</body>
+</html>
