@@ -1,0 +1,44 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 16-Extras
+  example: 02-import-styles.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Import CSS Module | phpkingdom.com</title>
+  <link rel="stylesheet" href="../course.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../index.html">Webpack Tutorials</a> · <a href="index.html">16-Extras</a></p>
+    <h1>Import CSS Module</h1>
+    <p class="meta"><strong>Focus:</strong> named class map · <strong>Scenario:</strong> button component</p>
+    <div class="note">Import the class map and apply generated local class names in JS.</div>
+    <div class="card">
+      <h2>webpack.config.js</h2>
+      <pre><code>// Button.js
+import styles from "./Button.module.css";
+
+export function Button({ label }) {
+  const el = document.createElement("button");
+  el.className = styles.primary;
+  el.textContent = label;
+  return el;
+}
+
+// Button.module.css
+// .primary { background:#075985; color:#fff; border:0; padding:.5rem 1rem; }</code></pre>
+    </div>
+    <p><a href="index.html">← All extras</a></p>
+    <footer><p>phpkingdom.com · Webpack extras</p></footer>
+  </div>
+</body>
+</html>
