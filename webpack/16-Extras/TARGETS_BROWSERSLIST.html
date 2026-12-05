@@ -1,0 +1,59 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 16-Extras
+  example: TARGETS_BROWSERSLIST.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Browserslist Targets | Webpack | phpkingdom.com</title>
+  <link rel="stylesheet" href="../course.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../index.html">Webpack Tutorials</a> · <a href="index.html">16-Extras</a></p>
+    <h1>Browserslist targets</h1>
+    <p class="meta">Align Babel/SWC, Autoprefixer, and modern build defaults with one target list.</p>
+
+    <div class="card">
+      <h2>package.json</h2>
+      <pre><code>{
+  "browserslist": [
+    "defaults",
+    "not dead",
+    "not op_mini all"
+  ]
+}</code></pre>
+    </div>
+
+    <div class="card">
+      <h2>Why it matters in Webpack</h2>
+      <ul class="clean">
+        <li>Babel presets and SWC can target the same browsers</li>
+        <li>PostCSS Autoprefixer reads Browserslist automatically</li>
+        <li>Over-targeting old browsers inflates polyfills and CSS</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Modern-only apps</h2>
+      <pre><code>{
+  "browserslist": [
+    "last 2 Chrome versions",
+    "last 2 Firefox versions",
+    "last 2 Safari versions"
+  ]
+}</code></pre>
+    </div>
+
+    <footer><p>phpkingdom.com · Webpack extras</p></footer>
+  </div>
+</body>
+</html>
