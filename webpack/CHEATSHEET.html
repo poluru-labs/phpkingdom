@@ -1,0 +1,97 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: Webpack Tutorials
+  example: CHEATSHEET.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>Webpack Cheatsheet | phpkingdom.com</title>
+  <link rel="stylesheet" href="course.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="index.html">Webpack Tutorials</a></p>
+    <h1>Cheatsheet</h1>
+    <p class="meta">Commands and config fragments you will reuse constantly.</p>
+
+    <div class="card">
+      <h2>Install</h2>
+      <pre><code>npm install -D webpack webpack-cli webpack-dev-server
+npm install -D html-webpack-plugin mini-css-extract-plugin
+npm install -D babel-loader @babel/core @babel/preset-env
+npm install -D css-loader style-loader sass sass-loader</code></pre>
+    </div>
+
+    <div class="card">
+      <h2>Scripts</h2>
+      <pre><code>{
+  "scripts": {
+    "dev": "webpack serve --mode development",
+    "build": "webpack --mode production",
+    "analyze": "webpack --mode production --analyze"
+  }
+}</code></pre>
+    </div>
+
+    <div class="card">
+      <h2>Minimal config</h2>
+      <pre><code>const path = require("path");
+const HtmlWebpackPlugin = require("html-webpack-plugin");
+
+module.exports = {
+  entry: "./src/index.js",
+  output: {
+    path: path.resolve(__dirname, "dist"),
+    filename: "js/[name].[contenthash:8].js",
+    clean: true,
+  },
+  plugins: [new HtmlWebpackPlugin({ template: "./public/index.html" })],
+  devServer: { hot: true, historyApiFallback: true, port: 8080 },
+};</code></pre>
+    </div>
+
+    <div class="card">
+      <h2>Loader order</h2>
+      <p class="meta">Remember: Webpack applies loaders <strong>right → left</strong> (bottom → top in an array).</p>
+      <pre><code>use: ["style-loader", "css-loader", "sass-loader"]
+// sass → css → style (injected)</code></pre>
+    </div>
+
+    <div class="card">
+      <h2>Code splitting</h2>
+      <pre><code>const page = await import(/* webpackChunkName: "page" */ "./page.js");
+
+optimization: {
+  splitChunks: { chunks: "all" },
+  runtimeChunk: "single",
+}</code></pre>
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <h2>Devtool picks</h2>
+        <pre><code>development:
+  eval-cheap-module-source-map
+
+production:
+  source-map
+  (or hidden-source-map)</code></pre>
+      </div>
+      <div class="card">
+        <h2>Cache</h2>
+        <pre><code>cache: { type: "filesystem" }</code></pre>
+      </div>
+    </div>
+
+    <footer><p>phpkingdom.com · Webpack course</p></footer>
+  </div>
+</body>
+</html>
