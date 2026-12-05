@@ -1,0 +1,39 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 16-Extras
+  example: 02-swc-vs-babel.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>SWC vs Babel | phpkingdom.com</title>
+  <link rel="stylesheet" href="../course.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../index.html">Webpack Tutorials</a> · <a href="index.html">16-Extras</a></p>
+    <h1>SWC vs Babel</h1>
+    <p class="meta"><strong>Focus:</strong> tradeoffs · <strong>Scenario:</strong> migration checklist</p>
+    <div class="note">SWC is usually faster; Babel still wins when you need a huge plugin ecosystem.</div>
+    <div class="card">
+      <h2>webpack.config.js</h2>
+      <pre><code>// Prefer SWC when:
+// - builds are CPU-bound on transpile
+// - you use standard modern JS/TS
+//
+// Prefer Babel when:
+// - you rely on niche Babel plugins/macros
+// - existing .babelrc is deeply customized</code></pre>
+    </div>
+    <p><a href="index.html">← All extras</a></p>
+    <footer><p>phpkingdom.com · Webpack extras</p></footer>
+  </div>
+</body>
+</html>

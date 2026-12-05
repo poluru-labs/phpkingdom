@@ -1,0 +1,52 @@
+<!--
+  sitename: phpkingdom.com
+  author name: Subrahmanyam Poluru
+  Email: mail.polurus@gmail.com
+  autor website: polurus.com
+  topic: 16-Extras
+  example: 01-swc-setup.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Subrahmanyam Poluru">
+  <title>SWC Loader Setup | phpkingdom.com</title>
+  <link rel="stylesheet" href="../course.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../index.html">Webpack Tutorials</a> · <a href="index.html">16-Extras</a></p>
+    <h1>SWC Loader Setup</h1>
+    <p class="meta"><strong>Focus:</strong> swc-loader · <strong>Scenario:</strong> faster transpilation</p>
+    <div class="note">Replace babel-loader with swc-loader for quicker JS/TS transforms in many apps.</div>
+    <div class="card">
+      <h2>webpack.config.js</h2>
+      <pre><code>module.exports = {
+  module: {
+    rules: [
+      {
+        test: /\.(js|mjs|jsx|ts|tsx)$/,
+        exclude: /node_modules/,
+        use: {
+          loader: "swc-loader",
+          options: {
+            jsc: {
+              parser: { syntax: "typescript", tsx: true },
+              target: "es2020",
+            },
+          },
+        },
+      },
+    ],
+  },
+  resolve: { extensions: [".ts", ".tsx", ".js", ".jsx"] },
+};</code></pre>
+    </div>
+    <p><a href="index.html">← All extras</a></p>
+    <footer><p>phpkingdom.com · Webpack extras</p></footer>
+  </div>
+</body>
+</html>
