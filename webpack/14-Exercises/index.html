@@ -13,15 +13,222 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="author" content="Subrahmanyam Poluru">
   <title>14-Exercises | Webpack Practice | phpkingdom.com</title>
-  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="../course.css">
 </head>
 <body>
   <div class="wrap">
     <div class="brand">phpkingdom.com</div>
+    <p class="meta"><a href="../index.html">Webpack Tutorials</a></p>
     <h1>14-Exercises — Webpack Practice</h1>
-    <p class="meta">25 exercises. Each has Problem → Solution.</p>
-    <p><a href="../README.md">← Webpack Tutorials</a></p>
-    <ol><li><strong>01-Exercise — Install Webpack</strong><br><span class='meta'>Install webpack, webpack-cli, and webpack-dev-server.</span><br><a href='01-Exercise/Problem/index.html'>Problem</a> | <a href='01-Exercise/Solution/index.html'>Solution</a></li><li><strong>02-Exercise — First Config</strong><br><span class='meta'>Create a minimal webpack.config.js with entry, output, and clean.</span><br><a href='02-Exercise/Problem/index.html'>Problem</a> | <a href='02-Exercise/Solution/index.html'>Solution</a></li><li><strong>03-Exercise — Mode Flag</strong><br><span class='meta'>Run a development build with --mode.</span><br><a href='03-Exercise/Problem/index.html'>Problem</a> | <a href='03-Exercise/Solution/index.html'>Solution</a></li><li><strong>04-Exercise — Babel Loader</strong><br><span class='meta'>Add babel-loader for .js files excluding node_modules.</span><br><a href='04-Exercise/Problem/index.html'>Problem</a> | <a href='04-Exercise/Solution/index.html'>Solution</a></li><li><strong>05-Exercise — CSS Chain</strong><br><span class='meta'>Load CSS with style-loader then css-loader.</span><br><a href='05-Exercise/Problem/index.html'>Problem</a> | <a href='05-Exercise/Solution/index.html'>Solution</a></li><li><strong>06-Exercise — PostCSS Loader</strong><br><span class='meta'>Insert postcss-loader between css-loader and sass-loader.</span><br><a href='06-Exercise/Problem/index.html'>Problem</a> | <a href='06-Exercise/Solution/index.html'>Solution</a></li><li><strong>07-Exercise — Html Plugin</strong><br><span class='meta'>Inject bundles into public/index.html.</span><br><a href='07-Exercise/Problem/index.html'>Problem</a> | <a href='07-Exercise/Solution/index.html'>Solution</a></li><li><strong>08-Exercise — Resolve Alias</strong><br><span class='meta'>Alias @ to the src directory.</span><br><a href='08-Exercise/Problem/index.html'>Problem</a> | <a href='08-Exercise/Solution/index.html'>Solution</a></li><li><strong>09-Exercise — Asset Module</strong><br><span class='meta'>Treat images as asset/resource.</span><br><a href='09-Exercise/Problem/index.html'>Problem</a> | <a href='09-Exercise/Solution/index.html'>Solution</a></li><li><strong>10-Exercise — Dev Server</strong><br><span class='meta'>Serve with hot reload on port 8080 and historyApiFallback.</span><br><a href='10-Exercise/Problem/index.html'>Problem</a> | <a href='10-Exercise/Solution/index.html'>Solution</a></li><li><strong>11-Exercise — Source Map</strong><br><span class='meta'>Use cheap source maps in development.</span><br><a href='11-Exercise/Problem/index.html'>Problem</a> | <a href='11-Exercise/Solution/index.html'>Solution</a></li><li><strong>12-Exercise — Dynamic Import</strong><br><span class='meta'>Lazy-load a module with a magic comment chunk name.</span><br><a href='12-Exercise/Problem/index.html'>Problem</a> | <a href='12-Exercise/Solution/index.html'>Solution</a></li><li><strong>13-Exercise — Split Chunks</strong><br><span class='meta'>Enable splitChunks for all chunks + runtimeChunk.</span><br><a href='13-Exercise/Problem/index.html'>Problem</a> | <a href='13-Exercise/Solution/index.html'>Solution</a></li><li><strong>14-Exercise — Content Hash</strong><br><span class='meta'>Name JS files with contenthash in production.</span><br><a href='14-Exercise/Problem/index.html'>Problem</a> | <a href='14-Exercise/Solution/index.html'>Solution</a></li><li><strong>15-Exercise — Define Plugin</strong><br><span class='meta'>Inject process.env.APP_ENV via DefinePlugin.</span><br><a href='15-Exercise/Problem/index.html'>Problem</a> | <a href='15-Exercise/Solution/index.html'>Solution</a></li><li><strong>16-Exercise — MiniCssExtract</strong><br><span class='meta'>Extract CSS in production builds.</span><br><a href='16-Exercise/Problem/index.html'>Problem</a> | <a href='16-Exercise/Solution/index.html'>Solution</a></li><li><strong>17-Exercise — webpack-merge</strong><br><span class='meta'>Merge common + production configs.</span><br><a href='17-Exercise/Problem/index.html'>Problem</a> | <a href='17-Exercise/Solution/index.html'>Solution</a></li><li><strong>18-Exercise — Tree Shaking Note</strong><br><span class='meta'>What package.json field helps tree shaking?</span><br><a href='18-Exercise/Problem/index.html'>Problem</a> | <a href='18-Exercise/Solution/index.html'>Solution</a></li><li><strong>19-Exercise — Bundle Analyzer</strong><br><span class='meta'>Emit a static analyzer report.</span><br><a href='19-Exercise/Problem/index.html'>Problem</a> | <a href='19-Exercise/Solution/index.html'>Solution</a></li><li><strong>20-Exercise — Filesystem Cache</strong><br><span class='meta'>Enable persistent filesystem cache.</span><br><a href='20-Exercise/Problem/index.html'>Problem</a> | <a href='20-Exercise/Solution/index.html'>Solution</a></li><li><strong>21-Exercise — TS Rule</strong><br><span class='meta'>Add a TypeScript rule with ts-loader.</span><br><a href='21-Exercise/Problem/index.html'>Problem</a> | <a href='21-Exercise/Solution/index.html'>Solution</a></li><li><strong>22-Exercise — Externals</strong><br><span class='meta'>Externalize lodash for a library build.</span><br><a href='22-Exercise/Problem/index.html'>Problem</a> | <a href='22-Exercise/Solution/index.html'>Solution</a></li><li><strong>23-Exercise — Module Federation</strong><br><span class='meta'>Sketch a host remotes entry.</span><br><a href='23-Exercise/Problem/index.html'>Problem</a> | <a href='23-Exercise/Solution/index.html'>Solution</a></li><li><strong>24-Exercise — Loader Error Tip</strong><br><span class='meta'>Module parse failed usually means…</span><br><a href='24-Exercise/Problem/index.html'>Problem</a> | <a href='24-Exercise/Solution/index.html'>Solution</a></li><li><strong>25-Exercise — Best Practice Recap</strong><br><span class='meta'>List three Webpack best practices.</span><br><a href='25-Exercise/Problem/index.html'>Problem</a> | <a href='25-Exercise/Solution/index.html'>Solution</a></li></ol>
+    <p class="meta">25 drills. Each has Problem → Solution. Work top to bottom after finishing basics.</p>
+    <div class="pill-row">
+      <a class="pill" href="../LEARNING_PATH.html">Learning path</a>
+      <a class="pill" href="../CHEATSHEET.html">Cheatsheet</a>
+      <a class="pill" href="../15-Templates/index.html">Templates</a>
+    </div>
+    <div class="grid">
+      <div class="topic">
+        <h3>Solution 01 — Install Webpack</h3>
+        <p class="meta">Install webpack, webpack-cli, and webpack-dev-server.</p>
+        <ul class="clean">
+          <li><a href="01-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="01-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 02 — First Config</h3>
+        <p class="meta">Create a minimal webpack.config.js with entry, output, and clean.</p>
+        <ul class="clean">
+          <li><a href="02-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="02-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 03 — Mode Flag</h3>
+        <p class="meta">Run a development build with --mode.</p>
+        <ul class="clean">
+          <li><a href="03-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="03-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 04 — Babel Loader</h3>
+        <p class="meta">Add babel-loader for .js files excluding node_modules.</p>
+        <ul class="clean">
+          <li><a href="04-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="04-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 05 — CSS Chain</h3>
+        <p class="meta">Load CSS with style-loader then css-loader.</p>
+        <ul class="clean">
+          <li><a href="05-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="05-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 06 — PostCSS Loader</h3>
+        <p class="meta">Insert postcss-loader between css-loader and sass-loader.</p>
+        <ul class="clean">
+          <li><a href="06-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="06-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 07 — Html Plugin</h3>
+        <p class="meta">Inject bundles into public/index.html.</p>
+        <ul class="clean">
+          <li><a href="07-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="07-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 08 — Resolve Alias</h3>
+        <p class="meta">Alias @ to the src directory.</p>
+        <ul class="clean">
+          <li><a href="08-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="08-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 09 — Asset Module</h3>
+        <p class="meta">Treat images as asset/resource.</p>
+        <ul class="clean">
+          <li><a href="09-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="09-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 10 — Dev Server</h3>
+        <p class="meta">Serve with hot reload on port 8080 and historyApiFallback.</p>
+        <ul class="clean">
+          <li><a href="10-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="10-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 11 — Source Map</h3>
+        <p class="meta">Use cheap source maps in development.</p>
+        <ul class="clean">
+          <li><a href="11-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="11-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 12 — Dynamic Import</h3>
+        <p class="meta">Lazy-load a module with a magic comment chunk name.</p>
+        <ul class="clean">
+          <li><a href="12-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="12-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 13 — Split Chunks</h3>
+        <p class="meta">Enable splitChunks for all chunks + runtimeChunk.</p>
+        <ul class="clean">
+          <li><a href="13-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="13-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 14 — Content Hash</h3>
+        <p class="meta">Name JS files with contenthash in production.</p>
+        <ul class="clean">
+          <li><a href="14-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="14-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 15 — Define Plugin</h3>
+        <p class="meta">Inject process.env.APP_ENV via DefinePlugin.</p>
+        <ul class="clean">
+          <li><a href="15-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="15-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 16 — MiniCssExtract</h3>
+        <p class="meta">Extract CSS in production builds.</p>
+        <ul class="clean">
+          <li><a href="16-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="16-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 17 — webpack-merge</h3>
+        <p class="meta">Merge common + production configs.</p>
+        <ul class="clean">
+          <li><a href="17-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="17-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 18 — Tree Shaking Note</h3>
+        <p class="meta">What package.json field helps tree shaking?</p>
+        <ul class="clean">
+          <li><a href="18-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="18-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 19 — Bundle Analyzer</h3>
+        <p class="meta">Emit a static analyzer report.</p>
+        <ul class="clean">
+          <li><a href="19-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="19-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 20 — Filesystem Cache</h3>
+        <p class="meta">Enable persistent filesystem cache.</p>
+        <ul class="clean">
+          <li><a href="20-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="20-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 21 — TS Rule</h3>
+        <p class="meta">Add a TypeScript rule with ts-loader.</p>
+        <ul class="clean">
+          <li><a href="21-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="21-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 22 — Externals</h3>
+        <p class="meta">Externalize lodash for a library build.</p>
+        <ul class="clean">
+          <li><a href="22-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="22-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 23 — Module Federation</h3>
+        <p class="meta">Sketch a host remotes entry.</p>
+        <ul class="clean">
+          <li><a href="23-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="23-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 24 — Loader Error Tip</h3>
+        <p class="meta">Module parse failed usually means…</p>
+        <ul class="clean">
+          <li><a href="24-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="24-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+      <div class="topic">
+        <h3>Solution 25 — Best Practice Recap</h3>
+        <p class="meta">List three Webpack best practices.</p>
+        <ul class="clean">
+          <li><a href="25-Exercise/Problem/index.html">Problem</a></li>
+          <li><a href="25-Exercise/Solution/index.html">Solution</a></li>
+        </ul>
+      </div>
+    </div>
+    <footer><p>phpkingdom.com · Webpack exercises</p></footer>
   </div>
 </body>
 </html>
