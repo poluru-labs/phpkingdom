@@ -241,6 +241,64 @@
           "label": "Playwright A11Y"
         }
       ]
+    },
+    {
+      "title": "Modern Extras",
+      "items": [
+        {
+          "href": "/tutorials/web-accessibility/wcag-22",
+          "label": "WCAG 2.2 Highlights"
+        },
+        {
+          "href": "/tutorials/web-accessibility/forced-colors",
+          "label": "Forced Colors & Contrast"
+        },
+        {
+          "href": "/tutorials/web-accessibility/accessible-names",
+          "label": "Accessible Names"
+        },
+        {
+          "href": "/tutorials/web-accessibility/live-regions-advanced",
+          "label": "Live Regions Advanced"
+        },
+        {
+          "href": "/tutorials/web-accessibility/testing-tooling",
+          "label": "Testing Tooling Notes"
+        }
+      ]
+    },
+    {
+      "title": "Guides & Checklists",
+      "items": [
+        {
+          "href": "/tutorials/web-accessibility/learning-path",
+          "label": "Learning Path"
+        },
+        {
+          "href": "/tutorials/web-accessibility/cheatsheet",
+          "label": "Cheatsheet"
+        },
+        {
+          "href": "/tutorials/web-accessibility/glossary",
+          "label": "Glossary"
+        },
+        {
+          "href": "/tutorials/web-accessibility/audit-checklist",
+          "label": "Audit Checklist"
+        },
+        {
+          "href": "/tutorials/web-accessibility/keyboard-checklist",
+          "label": "Keyboard Checklist"
+        },
+        {
+          "href": "/tutorials/web-accessibility/screen-reader-checklist",
+          "label": "Screen Reader Checklist"
+        },
+        {
+          "href": "/tutorials/web-accessibility/ship-checklist",
+          "label": "Ship Checklist"
+        }
+      ]
     }
   ]
 }

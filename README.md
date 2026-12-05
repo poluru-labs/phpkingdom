@@ -107,7 +107,7 @@ Lesson pages keep markup in `.html` and move presentation/behavior to sibling fi
 | [TypeScript](typescript/README.md) | 65 | 325 · [open](typescript/01-Basics/01-introduction/01-what-is-typescript.html) | 100 · [open](typescript/15-Exercises/index.html) | 25 · [open](typescript/16-Templates/index.html) |
 | [Popular UI Libraries](ui-libraries/README.md) | 345 | 8,625 · [open](ui-libraries/01-ui-library-basics/05-benefits/examples/) | 25 · [open](ui-libraries/70-Exercises/index.html) | 25 · [open](ui-libraries/71-Templates/index.html) |
 | [Vue.js](vue/README.md) | 60 | 1,500 · [open](vue/01-basics/03-setup/examples/) | 25 · [open](vue/13-Exercises/index.html) | 25 · [open](vue/14-Templates/index.html) |
-| [Web Accessibility](webaccessibility/README.md) | 49 | 245 · [open](webaccessibility/01-Basics/01-introduction/01-what-is-accessibility.html) | 100 · [open](webaccessibility/11-Exercises/index.html) | 25 · [open](webaccessibility/12-Templates/index.html) |
+| [Web Accessibility](webaccessibility/README.md) | 54 | 245 · [open](webaccessibility/01-Basics/01-introduction/01-what-is-accessibility.html) · [extras](webaccessibility/13-Extras/index.html) | 100 · [open](webaccessibility/11-Exercises/index.html) | 25 · [open](webaccessibility/12-Templates/index.html) |
 | [Web Components](webcomponents/README.md) | 60 | 355 · [open](webcomponents/01-Basics/01-introduction/01-what-are-wc.html) | 100 · [open](webcomponents/15-Exercises/index.html) | 25 · [open](webcomponents/16-Templates/index.html) |
 | [Webpack](webpack/README.md) | 70 | 1,625 · [open](webpack/01-basics/03-setup/examples/) · [extras](webpack/16-Extras/index.html) | 25 · [open](webpack/14-Exercises/index.html) | 25 · [open](webpack/15-Templates/index.html) |
 
