@@ -325,6 +325,64 @@
           "label": "Slow Build Fixes"
         }
       ]
+    },
+    {
+      "title": "Modern Extras",
+      "items": [
+        {
+          "href": "/tutorials/webpack/css-modules",
+          "label": "CSS Modules"
+        },
+        {
+          "href": "/tutorials/webpack/swc-loader",
+          "label": "SWC Loader"
+        },
+        {
+          "href": "/tutorials/webpack/copy-webpack-plugin",
+          "label": "Copy Webpack Plugin"
+        },
+        {
+          "href": "/tutorials/webpack/workbox-pwa",
+          "label": "Workbox PWA"
+        },
+        {
+          "href": "/tutorials/webpack/rspack-compare",
+          "label": "Rspack vs Webpack"
+        }
+      ]
+    },
+    {
+      "title": "Guides & Checklists",
+      "items": [
+        {
+          "href": "/tutorials/webpack/learning-path",
+          "label": "Learning Path"
+        },
+        {
+          "href": "/tutorials/webpack/cheatsheet",
+          "label": "Cheatsheet"
+        },
+        {
+          "href": "/tutorials/webpack/glossary",
+          "label": "Glossary"
+        },
+        {
+          "href": "/tutorials/webpack/production-checklist",
+          "label": "Production Checklist"
+        },
+        {
+          "href": "/tutorials/webpack/debug-checklist",
+          "label": "Debug Checklist"
+        },
+        {
+          "href": "/tutorials/webpack/env-patterns",
+          "label": "Environment Patterns"
+        },
+        {
+          "href": "/tutorials/webpack/browserslist-targets",
+          "label": "Browserslist Targets"
+        }
+      ]
     }
   ]
 }
